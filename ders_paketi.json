@@ -1,0 +1,5693 @@
+[
+  {
+    "id": "prep-2026-8-01",
+    "grade": 8,
+    "subject": "Din Kültürü",
+    "title": "8. Sınıf Din Kültürü – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "Zekât ve sadaka",
+        "text": "Zekâtın temel toplumsal amacı nedir?",
+        "options": [
+          "Yardımlaşma ve dayanışma",
+          "Rekabet",
+          "İsraf",
+          "Gösteriş"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Zekât ve sadaka",
+        "text": "Maddi imkânı olan Müslümanların belirli şartlarla verdiği farz mali ibadet hangisidir?",
+        "options": [
+          "Tesbih",
+          "Selam",
+          "Zekât",
+          "Dua"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Zekât ve sadaka",
+        "text": "Karşılık beklemeden yapılan gönüllü yardım nedir?",
+        "options": [
+          "Sadaka",
+          "İsraf",
+          "Faiz",
+          "Borç faizi"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Zekât ve sadaka",
+        "text": "Ramazan sonunda şartlarını taşıyanların verdiği mali ibadet hangisidir?",
+        "options": [
+          "Hac",
+          "Ezan",
+          "Fitre",
+          "Kurban"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Zekât ve sadaka",
+        "text": "Zekât verilecek mal için belirlenen asgari zenginlik ölçüsüne ne denir?",
+        "options": [
+          "Nisap",
+          "Vakit",
+          "Mikat",
+          "Kıble"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Zekât ve sadaka",
+        "text": "Yardım ederken en uygun davranış hangisidir?",
+        "options": [
+          "Küçümsemek",
+          "Gösteriş yapmak",
+          "Yardımı başa kakmak",
+          "İhtiyaç sahibinin onurunu korumak"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Kader ve kaza",
+        "text": "İnsanın seçim yapabilme yetisine ne denir?",
+        "options": [
+          "Ömür",
+          "Ecel",
+          "Rızık",
+          "İrade"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Kader ve kaza",
+        "text": "Çalışıp gerekli önlemleri aldıktan sonra Allah'a güvenmek nedir?",
+        "options": [
+          "İsraf",
+          "Tembellik",
+          "Kibir",
+          "Tevekkül"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Kader ve kaza",
+        "text": "İnsanın sorumlu olması hangi özelliğiyle ilişkilidir?",
+        "options": [
+          "Boy uzunluğu",
+          "Doğum yeri",
+          "Akıl ve irade",
+          "Göz rengi"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Kader ve kaza",
+        "text": "Canlının yaşamının sona erdiği vakte ne denir?",
+        "options": [
+          "Sadaka",
+          "Ecel",
+          "Nisap",
+          "Rızık"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Din ve hayat",
+        "text": "Can güvenliğinin korunması hangi temel değerdir?",
+        "options": [
+          "Malın artırılması",
+          "Gösteriş",
+          "Canın korunması",
+          "Rekabet"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Din ve hayat",
+        "text": "Hırsızlığın yasaklanması hangi değeri korur?",
+        "options": [
+          "Şöhret",
+          "İsraf",
+          "Rekabet",
+          "Malın korunması"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Din ve hayat",
+        "text": "Zararlı alışkanlıklardan uzak durmak özellikle hangi değeri korur?",
+        "options": [
+          "Sosyal statü",
+          "Ün",
+          "Servet gösterisi",
+          "Akıl ve beden sağlığı"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Din ve hayat",
+        "text": "Aile bireylerine sevgi ve saygı göstermek hangi ilkeyle uyumludur?",
+        "options": [
+          "Bencillik",
+          "Ailenin korunması",
+          "Kibir",
+          "İsraf"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Din ve hayat",
+        "text": "Bir anlaşmazlıkta adaletli davranmak neyi gerektirir?",
+        "options": [
+          "Yalan söylemek",
+          "Taraf tutmak",
+          "Hak gözetmek",
+          "Öç almak"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Zekât ve sadaka",
+        "text": "Yol üzerindeki zararlı bir nesneyi kaldırmak hangi davranışa örnektir?",
+        "options": [
+          "İsraf",
+          "Sadaka niteliğinde iyilik",
+          "Kibir",
+          "Faiz"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Kader ve kaza",
+        "text": "Sınava hazırlanan bir öğrencinin doğru tutumu hangisidir?",
+        "options": [
+          "Başkalarını suçlamak",
+          "Hiç çalışmamak",
+          "Çalışıp Allah'a güvenmek",
+          "Sadece şansa güvenmek"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Zekât ve sadaka",
+        "text": "Yardımlaşmanın toplumdaki etkisi hangisidir?",
+        "options": [
+          "Dayanışmayı güçlendirmesi",
+          "Güveni azaltması",
+          "İsrafı artırması",
+          "Düşmanlığı artırması"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Din ve hayat",
+        "text": "İslam'ın doğruluk ilkesine uygun davranış hangisidir?",
+        "options": [
+          "Hakkı gizlemek",
+          "Yalan söylemek",
+          "Emaneti sahibine vermek",
+          "Hile yapmak"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Din ve hayat",
+        "text": "İnsanların inanç konusunda zorlanmaması hangi değerle ilişkilidir?",
+        "options": [
+          "İsraf",
+          "Kibir",
+          "Rekabet",
+          "İnanç özgürlüğü"
+        ],
+        "answer": 3,
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-8-02",
+    "grade": 8,
+    "subject": "Fen Bilimleri",
+    "title": "8. Sınıf Fen Bilimleri – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "Basınç",
+        "text": "Aynı ağırlıkta iki cismin temas yüzeyi küçük olanı ne yapar?",
+        "options": [
+          "Basınç uygulamaz",
+          "Daha az basınç uygular",
+          "Aynı basıncı uygular",
+          "Daha büyük basınç uygular"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Basınç",
+        "text": "Sıvının derinliği arttıkça basıncı nasıl değişir?",
+        "options": [
+          "Azalır",
+          "Değişmez",
+          "Artar",
+          "Sıfırlanır"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Basınç",
+        "text": "Kar ayakkabılarının geniş yapılması ne sağlar?",
+        "options": [
+          "Ağırlığı yok eder",
+          "Basıncı azaltır",
+          "Kütleyi azaltır",
+          "Basıncı artırır"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Basınç",
+        "text": "Hidrolik fren hangi ilkeye dayanır?",
+        "options": [
+          "Isının yayılmasına",
+          "Manyetik çekime",
+          "Işığın kırılmasına",
+          "Sıvıların basıncı iletmesine"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Basınç",
+        "text": "Deniz seviyesinden yükseldikçe açık hava basıncı genellikle nasıl değişir?",
+        "options": [
+          "Azalır",
+          "Sabit kalır",
+          "Önce sıfır olur",
+          "Artar"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Madde ve endüstri",
+        "text": "Periyodik tabloda yatay sıralara ne denir?",
+        "options": [
+          "Karışım",
+          "Bileşik",
+          "Periyot",
+          "Grup"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Madde ve endüstri",
+        "text": "Periyodik tabloda dikey sütunlara ne denir?",
+        "options": [
+          "Molekül",
+          "Periyot",
+          "Atom",
+          "Grup"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Madde ve endüstri",
+        "text": "Bakır hangi sınıfa girer?",
+        "options": [
+          "Soy gaz",
+          "Yarı metal",
+          "Metal",
+          "Ametal"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Madde ve endüstri",
+        "text": "Oksijen hangi sınıfa girer?",
+        "options": [
+          "Alaşım",
+          "Metal",
+          "Yarı metal",
+          "Ametal"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Fiziksel değişim",
+        "text": "Buzun erimesi hangi değişimdir?",
+        "options": [
+          "Fiziksel",
+          "Çekirdek",
+          "Kimyasal",
+          "Biyolojik üreme"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Kimyasal değişim",
+        "text": "Demirin paslanması hangi değişimdir?",
+        "options": [
+          "Hal değişimi",
+          "Çözünme",
+          "Kimyasal",
+          "Fiziksel"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Kimyasal tepkimeler",
+        "text": "Kapalı kapta gerçekleşen kimyasal tepkimede toplam kütle ne olur?",
+        "options": [
+          "Korunur",
+          "Yok olur",
+          "Daima artar",
+          "Daima azalır"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Asitler ve bazlar",
+        "text": "pH değeri 3 olan çözelti nasıl sınıflandırılır?",
+        "options": [
+          "Asit",
+          "Baz",
+          "Metal",
+          "Nötr"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Asitler ve bazlar",
+        "text": "pH değeri 11 olan çözelti nasıl sınıflandırılır?",
+        "options": [
+          "Saf metal",
+          "Asit",
+          "Nötr",
+          "Baz"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Asitler ve bazlar",
+        "text": "Saf suyun 25 °C'deki pH değeri yaklaşık kaçtır?",
+        "options": [
+          "0",
+          "12",
+          "7",
+          "2"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Asitler ve bazlar",
+        "text": "Asit mavi turnusol kâğıdını hangi renge dönüştürür?",
+        "options": [
+          "Kırmızı",
+          "Siyah",
+          "Yeşil",
+          "Mavi"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "DNA ve genetik",
+        "text": "DNA'nın yapı birimi nedir?",
+        "options": [
+          "Glikoz",
+          "Yağ asidi",
+          "Nükleotit",
+          "Amino asit"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "DNA ve genetik",
+        "text": "Kalıtsal özellikleri taşıyan DNA bölümlerine ne denir?",
+        "options": [
+          "Organ",
+          "Doku",
+          "Hücre",
+          "Gen"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Adaptasyon",
+        "text": "Kutup ayılarının kalın kürkü neye örnektir?",
+        "options": [
+          "Kimyasal tepkime",
+          "Adaptasyon",
+          "Buharlaşma",
+          "Mitoz"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Mevsimler",
+        "text": "Mevsimlerin oluşumunda temel etken nedir?",
+        "options": [
+          "Eksen eğikliği ve dolanma",
+          "Dünya'nın günlük dönüşü tek başına",
+          "Ay'ın evreleri",
+          "Güneş'in günlük hareketi"
+        ],
+        "answer": 0,
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-8-03",
+    "grade": 8,
+    "subject": "LGS Denemesi",
+    "title": "8. Sınıf LGS Denemesi – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "Türkçe / Sözcükte anlam",
+        "text": "“Bu sözler içimi ısıttı.” cümlesinde ısıtmak hangi anlamdadır?",
+        "options": [
+          "Gerçek",
+          "Nicel",
+          "Mecaz",
+          "Terim"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Türkçe / Cümlede anlam",
+        "text": "“Yağmur yağdığı için maç ertelendi.” hangi ilişkiyi içerir?",
+        "options": [
+          "Amaç-sonuç",
+          "Karşılaştırma",
+          "Koşul",
+          "Neden-sonuç"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Türkçe / Cümlede anlam",
+        "text": "“Kitap almak için çarşıya gitti.” hangi ilişki vardır?",
+        "options": [
+          "Koşul",
+          "Örnekleme",
+          "Neden-sonuç",
+          "Amaç-sonuç"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Türkçe / Cümlede anlam",
+        "text": "“Düzenli çalışırsan başarırsın.” hangi ilişki vardır?",
+        "options": [
+          "Koşul",
+          "Benzetme",
+          "Karşılaştırma",
+          "Tanımlama"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Türkçe / Fiilimsi",
+        "text": "“Koşan çocuk yoruldu.” cümlesindeki fiilimsi türü nedir?",
+        "options": [
+          "Sıfat-fiil",
+          "Zarf-fiil",
+          "İsim-fiil",
+          "Çekimli fiil"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Türkçe / Fiilimsi",
+        "text": "“Yüzmek sağlığa yararlıdır.” sözcüğündeki fiilimsi türü nedir?",
+        "options": [
+          "Çekimli fiil",
+          "Zarf-fiil",
+          "Sıfat-fiil",
+          "İsim-fiil"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Türkçe / Fiilimsi",
+        "text": "“Gülerek konuştu.” cümlesinde gülerek hangi türdür?",
+        "options": [
+          "Zarf-fiil",
+          "Çekimli fiil",
+          "Sıfat-fiil",
+          "İsim-fiil"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Türkçe / Cümlenin ögeleri",
+        "text": "“Ali dün kitabı okudu.” cümlesinin öznesi nedir?",
+        "options": [
+          "Dün",
+          "Kitabı",
+          "Ali",
+          "Okudu"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Türkçe / Cümlenin ögeleri",
+        "text": "“Ali dün kitabı okudu.” belirtili nesne hangisidir?",
+        "options": [
+          "Okudu",
+          "Dün",
+          "Ali",
+          "Kitabı"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Türkçe / Cümlenin ögeleri",
+        "text": "“Çocuklar bahçede oynadı.” yer tamlayıcısı hangisidir?",
+        "options": [
+          "Yoktur",
+          "Bahçede",
+          "Çocuklar",
+          "Oynadı"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Fen Bilimleri / Basınç",
+        "text": "Aynı ağırlıkta iki cismin temas yüzeyi küçük olanı ne yapar?",
+        "options": [
+          "Basınç uygulamaz",
+          "Daha az basınç uygular",
+          "Aynı basıncı uygular",
+          "Daha büyük basınç uygular"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Fen Bilimleri / Basınç",
+        "text": "Sıvının derinliği arttıkça basıncı nasıl değişir?",
+        "options": [
+          "Azalır",
+          "Değişmez",
+          "Artar",
+          "Sıfırlanır"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Fen Bilimleri / Basınç",
+        "text": "Kar ayakkabılarının geniş yapılması ne sağlar?",
+        "options": [
+          "Ağırlığı yok eder",
+          "Basıncı azaltır",
+          "Kütleyi azaltır",
+          "Basıncı artırır"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Fen Bilimleri / Basınç",
+        "text": "Hidrolik fren hangi ilkeye dayanır?",
+        "options": [
+          "Isının yayılmasına",
+          "Manyetik çekime",
+          "Işığın kırılmasına",
+          "Sıvıların basıncı iletmesine"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Fen Bilimleri / Basınç",
+        "text": "Deniz seviyesinden yükseldikçe açık hava basıncı genellikle nasıl değişir?",
+        "options": [
+          "Azalır",
+          "Sabit kalır",
+          "Önce sıfır olur",
+          "Artar"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Fen Bilimleri / Madde ve endüstri",
+        "text": "Periyodik tabloda yatay sıralara ne denir?",
+        "options": [
+          "Karışım",
+          "Bileşik",
+          "Periyot",
+          "Grup"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Fen Bilimleri / Madde ve endüstri",
+        "text": "Periyodik tabloda dikey sütunlara ne denir?",
+        "options": [
+          "Molekül",
+          "Periyot",
+          "Atom",
+          "Grup"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Fen Bilimleri / Madde ve endüstri",
+        "text": "Bakır hangi sınıfa girer?",
+        "options": [
+          "Soy gaz",
+          "Yarı metal",
+          "Metal",
+          "Ametal"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Fen Bilimleri / Madde ve endüstri",
+        "text": "Oksijen hangi sınıfa girer?",
+        "options": [
+          "Alaşım",
+          "Metal",
+          "Yarı metal",
+          "Ametal"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Fen Bilimleri / Fiziksel değişim",
+        "text": "Buzun erimesi hangi değişimdir?",
+        "options": [
+          "Fiziksel",
+          "Çekirdek",
+          "Kimyasal",
+          "Biyolojik üreme"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İnkılap Tarihi / Millî Mücadele",
+        "text": "Mustafa Kemal'in Samsun'a çıktığı tarih hangisidir?",
+        "options": [
+          "30 Ağustos 1922",
+          "23 Nisan 1920",
+          "19 Mayıs 1919",
+          "29 Ekim 1923"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "İnkılap Tarihi / Millî Mücadele",
+        "text": "Amasya Genelgesi'nde kurtuluşun dayanağı ne olarak belirtilmiştir?",
+        "options": [
+          "İşgal güçlerinin desteği",
+          "Milletin azim ve kararı",
+          "Saltanatın tek başına kararı",
+          "Yabancı devletlerin yönetimi"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İnkılap Tarihi / Kongreler",
+        "text": "Erzurum Kongresi'nin “millî sınırlar içinde vatan bir bütündür” kararı neyi vurgular?",
+        "options": [
+          "Ekonomik ayrıcalık",
+          "Saltanatın kaldırılması",
+          "Vatanın bölünmezliği",
+          "Manda yönetimi"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "İnkılap Tarihi / Kongreler",
+        "text": "Sivas Kongresi'nde millî cemiyetlerin birleştirilmesinin amacı nedir?",
+        "options": [
+          "Millî birliği sağlamak",
+          "İşgalleri kabul etmek",
+          "Cepheleri kapatmak",
+          "Seçimleri kaldırmak"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İnkılap Tarihi / Misakımillî",
+        "text": "Misakımillî hangi kurumda kabul edildi?",
+        "options": [
+          "Temsil Heyeti",
+          "İstanbul Belediyesi",
+          "Cumhuriyet Senatosu",
+          "Son Osmanlı Mebusan Meclisi"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "İnkılap Tarihi / TBMM",
+        "text": "TBMM hangi tarihte açıldı?",
+        "options": [
+          "29 Ekim 1923",
+          "24 Temmuz 1923",
+          "19 Mayıs 1919",
+          "23 Nisan 1920"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "İnkılap Tarihi / TBMM",
+        "text": "TBMM'nin açılması hangi anlayışı güçlendirmiştir?",
+        "options": [
+          "Manda yönetimi",
+          "Mutlak monarşi",
+          "Millî egemenlik",
+          "Sömürgecilik"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "İnkılap Tarihi / Cepheler",
+        "text": "Doğu Cephesi'nde Türk ordusunun komutanı kimdi?",
+        "options": [
+          "Kâzım Karabekir",
+          "İsmet İnönü",
+          "Ali Fuat Cebesoy",
+          "Fevzi Çakmak"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İnkılap Tarihi / Cepheler",
+        "text": "Doğu Cephesi'ndeki başarı sonucunda hangi antlaşma imzalandı?",
+        "options": [
+          "Mudanya",
+          "Mondros",
+          "Gümrü",
+          "Lozan"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "İnkılap Tarihi / Cepheler",
+        "text": "Güney Cephesi'nde halkın işgallere karşı oluşturduğu yerel güçlere ne denir?",
+        "options": [
+          "Mebusan",
+          "Yeniçeri",
+          "Divan",
+          "Kuvayımilliye"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Din Kültürü / Zekât ve sadaka",
+        "text": "Zekâtın temel toplumsal amacı nedir?",
+        "options": [
+          "Yardımlaşma ve dayanışma",
+          "Rekabet",
+          "İsraf",
+          "Gösteriş"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Din Kültürü / Zekât ve sadaka",
+        "text": "Maddi imkânı olan Müslümanların belirli şartlarla verdiği farz mali ibadet hangisidir?",
+        "options": [
+          "Tesbih",
+          "Selam",
+          "Zekât",
+          "Dua"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Din Kültürü / Zekât ve sadaka",
+        "text": "Karşılık beklemeden yapılan gönüllü yardım nedir?",
+        "options": [
+          "Sadaka",
+          "İsraf",
+          "Faiz",
+          "Borç faizi"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Din Kültürü / Zekât ve sadaka",
+        "text": "Ramazan sonunda şartlarını taşıyanların verdiği mali ibadet hangisidir?",
+        "options": [
+          "Hac",
+          "Ezan",
+          "Fitre",
+          "Kurban"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Din Kültürü / Zekât ve sadaka",
+        "text": "Zekât verilecek mal için belirlenen asgari zenginlik ölçüsüne ne denir?",
+        "options": [
+          "Nisap",
+          "Vakit",
+          "Mikat",
+          "Kıble"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Din Kültürü / Zekât ve sadaka",
+        "text": "Yardım ederken en uygun davranış hangisidir?",
+        "options": [
+          "Küçümsemek",
+          "Gösteriş yapmak",
+          "Yardımı başa kakmak",
+          "İhtiyaç sahibinin onurunu korumak"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Din Kültürü / Kader ve kaza",
+        "text": "İnsanın seçim yapabilme yetisine ne denir?",
+        "options": [
+          "Ömür",
+          "Ecel",
+          "Rızık",
+          "İrade"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Din Kültürü / Kader ve kaza",
+        "text": "Çalışıp gerekli önlemleri aldıktan sonra Allah'a güvenmek nedir?",
+        "options": [
+          "İsraf",
+          "Tembellik",
+          "Kibir",
+          "Tevekkül"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Din Kültürü / Kader ve kaza",
+        "text": "İnsanın sorumlu olması hangi özelliğiyle ilişkilidir?",
+        "options": [
+          "Boy uzunluğu",
+          "Doğum yeri",
+          "Akıl ve irade",
+          "Göz rengi"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Din Kültürü / Kader ve kaza",
+        "text": "Canlının yaşamının sona erdiği vakte ne denir?",
+        "options": [
+          "Sadaka",
+          "Ecel",
+          "Nisap",
+          "Rızık"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İngilizce / In the kitchen",
+        "text": "Which verb means cutting food into small pieces?",
+        "options": [
+          "Serve",
+          "Pour",
+          "Boil",
+          "Chop"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "İngilizce / In the kitchen",
+        "text": "You need hot water to cook pasta. What should you do first?",
+        "options": [
+          "Freeze the pasta.",
+          "Wash the plate.",
+          "Boil the water.",
+          "Slice the bread."
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "İngilizce / In the kitchen",
+        "text": "“Add some salt.” What does add mean?",
+        "options": [
+          "Take out",
+          "Wash",
+          "Throw away",
+          "Put in"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "İngilizce / In the kitchen",
+        "text": "Which tool is used to cut vegetables?",
+        "options": [
+          "Cup",
+          "Oven",
+          "Knife",
+          "Plate"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "İngilizce / In the kitchen",
+        "text": "“First, peel the potatoes. Then, cut them.” What happens after peeling?",
+        "options": [
+          "Cutting",
+          "Serving",
+          "Frying",
+          "Washing dishes"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İngilizce / On the phone",
+        "text": "“May I speak to Ece, please?” is used to do what?",
+        "options": [
+          "Ask for someone on the phone",
+          "Order a meal",
+          "Ask the time",
+          "Buy a ticket"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İngilizce / On the phone",
+        "text": "“Hold on, please.” means what?",
+        "options": [
+          "Call yesterday.",
+          "Wait a moment.",
+          "Hang up now.",
+          "Speak louder."
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İngilizce / On the phone",
+        "text": "“She isn't available right now.” What can you say?",
+        "options": [
+          "Turn left.",
+          "Happy birthday.",
+          "Can I leave a message?",
+          "Enjoy your meal."
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "İngilizce / On the phone",
+        "text": "Which sentence is a polite offer to take a message?",
+        "options": [
+          "Where is the museum?",
+          "Would you like to leave a message?",
+          "How much is it?",
+          "What is your recipe?"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İngilizce / On the phone",
+        "text": "“The line is busy.” What should you do?",
+        "options": [
+          "Try again later.",
+          "Cook dinner.",
+          "Read a map.",
+          "Open the window."
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Matematik / Veri analizi ve grafikler",
+        "text": "Bir kütüphanede pazartesi 14, salı 21, çarşamba 35 kitap ödünç verilmiştir. Üç günlük toplam kaçtır?",
+        "image": "",
+        "options": [
+          "70",
+          "49",
+          "56",
+          "35"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "Matematik / Basit olayların olasılığı",
+        "text": "Bir torbada 2 kırmızı ve 7 mavi eş büyüklükte top vardır. Rastgele seçilen topun kırmızı olma olasılığı kaçtır?",
+        "image": "",
+        "options": [
+          "1",
+          "2/7",
+          "2/9",
+          "7/9"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Matematik / Basit olayların olasılığı",
+        "text": "Bir torbada 2 kırmızı ve 9 mavi eş büyüklükte top vardır. Rastgele seçilen topun kırmızı olma olasılığı kaçtır?",
+        "image": "",
+        "options": [
+          "1",
+          "9/11",
+          "2/9",
+          "2/11"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Matematik / Ondalık sayıların karekökü",
+        "text": "√0,09 ifadesinin değeri kaçtır?",
+        "image": "",
+        "options": [
+          "0,03",
+          "3",
+          "0,4",
+          "0,3"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Matematik / Veri analizi ve grafikler",
+        "text": "Bir kütüphanede pazartesi 8, salı 12, çarşamba 20 kitap ödünç verilmiştir. Üç günlük toplam kaçtır?",
+        "image": "",
+        "options": [
+          "20",
+          "32",
+          "28",
+          "40"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Matematik / Ondalık sayıların karekökü",
+        "text": "√0,36 ifadesinin değeri kaçtır?",
+        "image": "",
+        "options": [
+          "6",
+          "0,7",
+          "0,6",
+          "0,06"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Matematik / Kareköklü ifadelerde çarpma ve bölme",
+        "text": "√24 × √6 işleminin sonucu kaçtır?",
+        "image": "",
+        "options": [
+          "13",
+          "12",
+          "24",
+          "11"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Matematik / Kareköklü ifadelerde çarpma ve bölme",
+        "text": "√63 × √7 işleminin sonucu kaçtır?",
+        "image": "",
+        "options": [
+          "21",
+          "22",
+          "20",
+          "42"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "Matematik / Kareköklü ifadelerde çarpma ve bölme",
+        "text": "√180 × √5 işleminin sonucu kaçtır?",
+        "image": "",
+        "options": [
+          "31",
+          "29",
+          "30",
+          "60"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Matematik / Veri analizi ve grafikler",
+        "text": "Bir kütüphanede pazartesi 12, salı 18, çarşamba 30 kitap ödünç verilmiştir. Üç günlük toplam kaçtır?",
+        "image": "",
+        "options": [
+          "48",
+          "60",
+          "30",
+          "42"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-8-04",
+    "grade": 8,
+    "subject": "Matematik",
+    "title": "8. Sınıf Matematik – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "Veri analizi ve grafikler",
+        "text": "Bir kütüphanede pazartesi 14, salı 21, çarşamba 35 kitap ödünç verilmiştir. Üç günlük toplam kaçtır?",
+        "image": "",
+        "options": [
+          "70",
+          "49",
+          "56",
+          "35"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "Basit olayların olasılığı",
+        "text": "Bir torbada 2 kırmızı ve 7 mavi eş büyüklükte top vardır. Rastgele seçilen topun kırmızı olma olasılığı kaçtır?",
+        "image": "",
+        "options": [
+          "1",
+          "2/7",
+          "2/9",
+          "7/9"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Basit olayların olasılığı",
+        "text": "Bir torbada 2 kırmızı ve 9 mavi eş büyüklükte top vardır. Rastgele seçilen topun kırmızı olma olasılığı kaçtır?",
+        "image": "",
+        "options": [
+          "1",
+          "9/11",
+          "2/9",
+          "2/11"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Ondalık sayıların karekökü",
+        "text": "√0,09 ifadesinin değeri kaçtır?",
+        "image": "",
+        "options": [
+          "0,03",
+          "3",
+          "0,4",
+          "0,3"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Veri analizi ve grafikler",
+        "text": "Bir kütüphanede pazartesi 8, salı 12, çarşamba 20 kitap ödünç verilmiştir. Üç günlük toplam kaçtır?",
+        "image": "",
+        "options": [
+          "20",
+          "32",
+          "28",
+          "40"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Ondalık sayıların karekökü",
+        "text": "√0,36 ifadesinin değeri kaçtır?",
+        "image": "",
+        "options": [
+          "6",
+          "0,7",
+          "0,6",
+          "0,06"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Kareköklü ifadelerde çarpma ve bölme",
+        "text": "√24 × √6 işleminin sonucu kaçtır?",
+        "image": "",
+        "options": [
+          "13",
+          "12",
+          "24",
+          "11"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Kareköklü ifadelerde çarpma ve bölme",
+        "text": "√63 × √7 işleminin sonucu kaçtır?",
+        "image": "",
+        "options": [
+          "21",
+          "22",
+          "20",
+          "42"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "Kareköklü ifadelerde çarpma ve bölme",
+        "text": "√180 × √5 işleminin sonucu kaçtır?",
+        "image": "",
+        "options": [
+          "31",
+          "29",
+          "30",
+          "60"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Veri analizi ve grafikler",
+        "text": "Bir kütüphanede pazartesi 12, salı 18, çarşamba 30 kitap ödünç verilmiştir. Üç günlük toplam kaçtır?",
+        "image": "",
+        "options": [
+          "48",
+          "60",
+          "30",
+          "42"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Gerçek sayılar",
+        "text": "Aşağıdaki sayılardan hangisi irrasyoneldir?",
+        "image": "",
+        "options": [
+          "3/2",
+          "√9",
+          "3",
+          "√10"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Kareköklü ifadelerde toplama ve çıkarma",
+        "text": "8√3 − 5√3 işleminin sonucu nedir?",
+        "image": "",
+        "options": [
+          "13√3",
+          "3√4",
+          "40√3",
+          "3√3"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Basit olayların olasılığı",
+        "text": "Bir torbada 4 kırmızı ve 9 mavi eş büyüklükte top vardır. Rastgele seçilen topun kırmızı olma olasılığı kaçtır?",
+        "image": "",
+        "options": [
+          "9/13",
+          "4/9",
+          "4/13",
+          "1"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Veri analizi ve grafikler",
+        "text": "Bir kütüphanede pazartesi 10, salı 25, çarşamba 15 kitap ödünç verilmiştir. Üç günlük toplam kaçtır?",
+        "image": "",
+        "options": [
+          "35",
+          "40",
+          "50",
+          "25"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Kareköklü ifadelerde çarpma ve bölme",
+        "text": "√12 × √3 işleminin sonucu kaçtır?",
+        "image": "",
+        "options": [
+          "12",
+          "5",
+          "7",
+          "6"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Kareköklü ifadelerde çarpma ve bölme",
+        "text": "√100 × √4 işleminin sonucu kaçtır?",
+        "image": "",
+        "options": [
+          "19",
+          "40",
+          "20",
+          "21"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Kareköklü ifadelerde çarpma ve bölme",
+        "text": "√50 × √2 işleminin sonucu kaçtır?",
+        "image": "",
+        "options": [
+          "20",
+          "9",
+          "11",
+          "10"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Kareköklü ifadelerde toplama ve çıkarma",
+        "text": "6√5 − 2√5 işleminin sonucu nedir?",
+        "image": "",
+        "options": [
+          "12√5",
+          "8√5",
+          "4√5",
+          "4√6"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Ondalık sayıların karekökü",
+        "text": "√0,16 ifadesinin değeri kaçtır?",
+        "image": "",
+        "options": [
+          "4",
+          "0,04",
+          "0,5",
+          "0,4"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Veri analizi ve grafikler",
+        "text": "Bir kütüphanede pazartesi 24, salı 16, çarşamba 40 kitap ödünç verilmiştir. Üç günlük toplam kaçtır?",
+        "image": "",
+        "options": [
+          "56",
+          "64",
+          "40",
+          "80"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Kareköklü ifadelerde toplama ve çıkarma",
+        "text": "9√7 − 4√7 işleminin sonucu nedir?",
+        "image": "",
+        "options": [
+          "36√7",
+          "5√7",
+          "5√8",
+          "13√7"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Veri analizi ve grafikler",
+        "text": "Bir kütüphanede pazartesi 18, salı 24, çarşamba 30 kitap ödünç verilmiştir. Üç günlük toplam kaçtır?",
+        "image": "",
+        "options": [
+          "42",
+          "48",
+          "72",
+          "54"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Kareköklü ifadelerde çarpma ve bölme",
+        "text": "√45 × √5 işleminin sonucu kaçtır?",
+        "image": "",
+        "options": [
+          "30",
+          "15",
+          "16",
+          "14"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Kareköklü ifadelerde toplama ve çıkarma",
+        "text": "5√2 − 3√2 işleminin sonucu nedir?",
+        "image": "",
+        "options": [
+          "2√2",
+          "15√2",
+          "2√3",
+          "8√2"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "Basit olayların olasılığı",
+        "text": "Bir torbada 5 kırmızı ve 9 mavi eş büyüklükte top vardır. Rastgele seçilen topun kırmızı olma olasılığı kaçtır?",
+        "image": "",
+        "options": [
+          "1",
+          "9/14",
+          "5/9",
+          "5/14"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Gerçek sayılar",
+        "text": "Aşağıdaki sayılardan hangisi irrasyoneldir?",
+        "image": "",
+        "options": [
+          "√17",
+          "4/2",
+          "√16",
+          "4"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "Ondalık sayıların karekökü",
+        "text": "√0,04 ifadesinin değeri kaçtır?",
+        "image": "",
+        "options": [
+          "0,02",
+          "0,2",
+          "2",
+          "0,3"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Gerçek sayılar",
+        "text": "Aşağıdaki sayılardan hangisi irrasyoneldir?",
+        "image": "",
+        "options": [
+          "√26",
+          "√25",
+          "5/2",
+          "5"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "Basit olayların olasılığı",
+        "text": "Bir torbada 3 kırmızı ve 8 mavi eş büyüklükte top vardır. Rastgele seçilen topun kırmızı olma olasılığı kaçtır?",
+        "image": "",
+        "options": [
+          "8/11",
+          "3/11",
+          "3/8",
+          "1"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Basit olayların olasılığı",
+        "text": "Bir torbada 7 kırmızı ve 8 mavi eş büyüklükte top vardır. Rastgele seçilen topun kırmızı olma olasılığı kaçtır?",
+        "image": "",
+        "options": [
+          "8/15",
+          "7/8",
+          "1",
+          "7/15"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Gerçek sayılar",
+        "text": "Aşağıdaki sayılardan hangisi irrasyoneldir?",
+        "image": "",
+        "options": [
+          "√5",
+          "2",
+          "√4",
+          "2/2"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "Basit olayların olasılığı",
+        "text": "Bir torbada 3 kırmızı ve 5 mavi eş büyüklükte top vardır. Rastgele seçilen topun kırmızı olma olasılığı kaçtır?",
+        "image": "",
+        "options": [
+          "3/5",
+          "5/8",
+          "3/8",
+          "1"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Kareköklü ifadelerde toplama ve çıkarma",
+        "text": "7√3 − 2√3 işleminin sonucu nedir?",
+        "image": "",
+        "options": [
+          "14√3",
+          "5√4",
+          "9√3",
+          "5√3"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Basit olayların olasılığı",
+        "text": "Bir torbada 5 kırmızı ve 7 mavi eş büyüklükte top vardır. Rastgele seçilen topun kırmızı olma olasılığı kaçtır?",
+        "image": "",
+        "options": [
+          "5/12",
+          "5/7",
+          "7/12",
+          "1"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "Kareköklü ifadelerde toplama ve çıkarma",
+        "text": "8√7 − 1√7 işleminin sonucu nedir?",
+        "image": "",
+        "options": [
+          "7√7",
+          "8√7",
+          "9√7",
+          "7√8"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "Kareköklü ifadelerde çarpma ve bölme",
+        "text": "√147 × √3 işleminin sonucu kaçtır?",
+        "image": "",
+        "options": [
+          "42",
+          "20",
+          "22",
+          "21"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Kareköklü ifadelerde toplama ve çıkarma",
+        "text": "9√2 − 2√2 işleminin sonucu nedir?",
+        "image": "",
+        "options": [
+          "18√2",
+          "7√2",
+          "7√3",
+          "11√2"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Veri analizi ve grafikler",
+        "text": "Bir kütüphanede pazartesi 9, salı 15, çarşamba 36 kitap ödünç verilmiştir. Üç günlük toplam kaçtır?",
+        "image": "",
+        "options": [
+          "45",
+          "51",
+          "60",
+          "24"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Kareköklü ifadelerde toplama ve çıkarma",
+        "text": "8√5 − 3√5 işleminin sonucu nedir?",
+        "image": "",
+        "options": [
+          "24√5",
+          "5√6",
+          "5√5",
+          "11√5"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Veri analizi ve grafikler",
+        "text": "Bir kütüphanede pazartesi 15, salı 20, çarşamba 25 kitap ödünç verilmiştir. Üç günlük toplam kaçtır?",
+        "image": "",
+        "options": [
+          "45",
+          "60",
+          "40",
+          "35"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-8-05",
+    "grade": 8,
+    "subject": "Türkçe",
+    "title": "8. Sınıf Türkçe – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "Sözcükte anlam",
+        "text": "“Bu sözler içimi ısıttı.” cümlesinde ısıtmak hangi anlamdadır?",
+        "options": [
+          "Gerçek",
+          "Nicel",
+          "Mecaz",
+          "Terim"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Cümlede anlam",
+        "text": "“Yağmur yağdığı için maç ertelendi.” hangi ilişkiyi içerir?",
+        "options": [
+          "Amaç-sonuç",
+          "Karşılaştırma",
+          "Koşul",
+          "Neden-sonuç"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Cümlede anlam",
+        "text": "“Kitap almak için çarşıya gitti.” hangi ilişki vardır?",
+        "options": [
+          "Koşul",
+          "Örnekleme",
+          "Neden-sonuç",
+          "Amaç-sonuç"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Cümlede anlam",
+        "text": "“Düzenli çalışırsan başarırsın.” hangi ilişki vardır?",
+        "options": [
+          "Koşul",
+          "Benzetme",
+          "Karşılaştırma",
+          "Tanımlama"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Fiilimsi",
+        "text": "“Koşan çocuk yoruldu.” cümlesindeki fiilimsi türü nedir?",
+        "options": [
+          "Sıfat-fiil",
+          "Zarf-fiil",
+          "İsim-fiil",
+          "Çekimli fiil"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Fiilimsi",
+        "text": "“Yüzmek sağlığa yararlıdır.” sözcüğündeki fiilimsi türü nedir?",
+        "options": [
+          "Çekimli fiil",
+          "Zarf-fiil",
+          "Sıfat-fiil",
+          "İsim-fiil"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Fiilimsi",
+        "text": "“Gülerek konuştu.” cümlesinde gülerek hangi türdür?",
+        "options": [
+          "Zarf-fiil",
+          "Çekimli fiil",
+          "Sıfat-fiil",
+          "İsim-fiil"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Cümlenin ögeleri",
+        "text": "“Ali dün kitabı okudu.” cümlesinin öznesi nedir?",
+        "options": [
+          "Dün",
+          "Kitabı",
+          "Ali",
+          "Okudu"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Cümlenin ögeleri",
+        "text": "“Ali dün kitabı okudu.” belirtili nesne hangisidir?",
+        "options": [
+          "Okudu",
+          "Dün",
+          "Ali",
+          "Kitabı"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Cümlenin ögeleri",
+        "text": "“Çocuklar bahçede oynadı.” yer tamlayıcısı hangisidir?",
+        "options": [
+          "Yoktur",
+          "Bahçede",
+          "Çocuklar",
+          "Oynadı"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Cümlenin ögeleri",
+        "text": "“Sabah erkenden yola çıktık.” yüklem hangisidir?",
+        "options": [
+          "Çıktık",
+          "Erkenden",
+          "Sabah",
+          "Yola"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Yazım kuralları",
+        "text": "Hangisinin yazımı doğrudur?",
+        "options": [
+          "Hiç bir",
+          "Herşey",
+          "Her şey",
+          "Bir çok"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Yazım kuralları",
+        "text": "Hangisi doğru yazılmıştır?",
+        "options": [
+          "Ben de geldim.",
+          "Ben degeldim.",
+          "Ben de geldim deki.",
+          "Bende geldim."
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Noktalama",
+        "text": "“Eyvah, otobüsü kaçırdım” cümlesinin sonuna hangi işaret uygundur?",
+        "options": [
+          "İki nokta",
+          "Noktalı virgül",
+          "Ünlem",
+          "Virgül"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Paragraf",
+        "text": "“Su kaynakları sınırlıdır. Diş fırçalarken musluğu kapatmak küçük ama etkili bir adımdır.” ana düşünce nedir?",
+        "options": [
+          "Musluklar değiştirilmelidir.",
+          "Diş fırçalamak zararlıdır.",
+          "Su sınırsızdır.",
+          "Su tasarrufu önemlidir."
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Paragraf",
+        "text": "“Kütüphaneler bilgiye ulaşmayı kolaylaştırır. Ayrıca sessiz çalışma ortamı sunar.” konu nedir?",
+        "options": [
+          "Kitap fiyatları",
+          "Yazarların hayatı",
+          "Kütüphanelerin yararları",
+          "Okul saatleri"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Söz sanatları",
+        "text": "“Bulutlar ağladı.” hangi sanat vardır?",
+        "options": [
+          "Kişileştirme",
+          "Abartma",
+          "Konuşturma",
+          "Tezat"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Söz sanatları",
+        "text": "“Aslan gibi cesurdu.” hangi sanat vardır?",
+        "options": [
+          "Konuşturma",
+          "Kişileştirme",
+          "Benzetme",
+          "Tezat"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Anlatım biçimleri",
+        "text": "Bir varlığın görünüşünü ayrıntılarıyla anlatmak hangi biçimdir?",
+        "options": [
+          "Öyküleme",
+          "Betimleme",
+          "Kanıtlama",
+          "Tartışma"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Metin türleri",
+        "text": "Bir kişinin yaşadığı olayları tarih belirterek günü gününe yazması hangi türdür?",
+        "options": [
+          "Günlük",
+          "Masal",
+          "Fabl",
+          "Makale"
+        ],
+        "answer": 0,
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-8-06",
+    "grade": 8,
+    "subject": "İngilizce",
+    "title": "8. Sınıf İngilizce – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "In the kitchen",
+        "text": "Which verb means cutting food into small pieces?",
+        "options": [
+          "Serve",
+          "Pour",
+          "Boil",
+          "Chop"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "In the kitchen",
+        "text": "You need hot water to cook pasta. What should you do first?",
+        "options": [
+          "Freeze the pasta.",
+          "Wash the plate.",
+          "Boil the water.",
+          "Slice the bread."
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "In the kitchen",
+        "text": "“Add some salt.” What does add mean?",
+        "options": [
+          "Take out",
+          "Wash",
+          "Throw away",
+          "Put in"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "In the kitchen",
+        "text": "Which tool is used to cut vegetables?",
+        "options": [
+          "Cup",
+          "Oven",
+          "Knife",
+          "Plate"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "In the kitchen",
+        "text": "“First, peel the potatoes. Then, cut them.” What happens after peeling?",
+        "options": [
+          "Cutting",
+          "Serving",
+          "Frying",
+          "Washing dishes"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "On the phone",
+        "text": "“May I speak to Ece, please?” is used to do what?",
+        "options": [
+          "Ask for someone on the phone",
+          "Order a meal",
+          "Ask the time",
+          "Buy a ticket"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "On the phone",
+        "text": "“Hold on, please.” means what?",
+        "options": [
+          "Call yesterday.",
+          "Wait a moment.",
+          "Hang up now.",
+          "Speak louder."
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "On the phone",
+        "text": "“She isn't available right now.” What can you say?",
+        "options": [
+          "Turn left.",
+          "Happy birthday.",
+          "Can I leave a message?",
+          "Enjoy your meal."
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "On the phone",
+        "text": "Which sentence is a polite offer to take a message?",
+        "options": [
+          "Where is the museum?",
+          "Would you like to leave a message?",
+          "How much is it?",
+          "What is your recipe?"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "On the phone",
+        "text": "“The line is busy.” What should you do?",
+        "options": [
+          "Try again later.",
+          "Cook dinner.",
+          "Read a map.",
+          "Open the window."
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "The Internet",
+        "text": "Which action is safest online?",
+        "options": [
+          "Post your home address publicly.",
+          "Use a strong password.",
+          "Open every unknown link.",
+          "Share your password."
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "The Internet",
+        "text": "What does “download” mean?",
+        "options": [
+          "Get a file from the internet",
+          "Print a book",
+          "Delete a screen",
+          "Turn off a phone"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "The Internet",
+        "text": "“I use the Internet to search for information.” What is the purpose?",
+        "options": [
+          "Playing outside",
+          "Cooking food",
+          "Cleaning a room",
+          "Finding information"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "The Internet",
+        "text": "Which device can connect to the Internet?",
+        "options": [
+          "A pencil",
+          "A spoon",
+          "A smartphone",
+          "A chair"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "The Internet",
+        "text": "Which is an example of online communication?",
+        "options": [
+          "Washing a car",
+          "Playing offline chess",
+          "Cutting paper",
+          "Sending an email"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Friendship",
+        "text": "“Would you like to come to my party?” What is an acceptance?",
+        "options": [
+          "Sorry, I'm busy.",
+          "Maybe another time.",
+          "Sure, I'd love to.",
+          "I can't make it."
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Friendship",
+        "text": "A good friend is usually what?",
+        "options": [
+          "Trustworthy",
+          "Selfish",
+          "Rude",
+          "Dishonest"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Teen life",
+        "text": "“I usually read books after school.” How often?",
+        "options": [
+          "Rarely",
+          "Usually",
+          "Never",
+          "Once a year"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Teen life",
+        "text": "Which is an indoor activity?",
+        "options": [
+          "Hiking in the mountains",
+          "Camping in a forest",
+          "Reading a novel",
+          "Swimming in the sea"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Teen life",
+        "text": "“I prefer cycling to running.” Which activity does the speaker like more?",
+        "options": [
+          "Swimming",
+          "Running",
+          "Cycling",
+          "Dancing"
+        ],
+        "answer": 2,
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-8-07",
+    "grade": 8,
+    "subject": "İnkılap Tarihi",
+    "title": "8. Sınıf İnkılap Tarihi – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "Millî Mücadele",
+        "text": "Mustafa Kemal'in Samsun'a çıktığı tarih hangisidir?",
+        "options": [
+          "30 Ağustos 1922",
+          "23 Nisan 1920",
+          "19 Mayıs 1919",
+          "29 Ekim 1923"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Millî Mücadele",
+        "text": "Amasya Genelgesi'nde kurtuluşun dayanağı ne olarak belirtilmiştir?",
+        "options": [
+          "İşgal güçlerinin desteği",
+          "Milletin azim ve kararı",
+          "Saltanatın tek başına kararı",
+          "Yabancı devletlerin yönetimi"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Kongreler",
+        "text": "Erzurum Kongresi'nin “millî sınırlar içinde vatan bir bütündür” kararı neyi vurgular?",
+        "options": [
+          "Ekonomik ayrıcalık",
+          "Saltanatın kaldırılması",
+          "Vatanın bölünmezliği",
+          "Manda yönetimi"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Kongreler",
+        "text": "Sivas Kongresi'nde millî cemiyetlerin birleştirilmesinin amacı nedir?",
+        "options": [
+          "Millî birliği sağlamak",
+          "İşgalleri kabul etmek",
+          "Cepheleri kapatmak",
+          "Seçimleri kaldırmak"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Misakımillî",
+        "text": "Misakımillî hangi kurumda kabul edildi?",
+        "options": [
+          "Temsil Heyeti",
+          "İstanbul Belediyesi",
+          "Cumhuriyet Senatosu",
+          "Son Osmanlı Mebusan Meclisi"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "TBMM",
+        "text": "TBMM hangi tarihte açıldı?",
+        "options": [
+          "29 Ekim 1923",
+          "24 Temmuz 1923",
+          "19 Mayıs 1919",
+          "23 Nisan 1920"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "TBMM",
+        "text": "TBMM'nin açılması hangi anlayışı güçlendirmiştir?",
+        "options": [
+          "Manda yönetimi",
+          "Mutlak monarşi",
+          "Millî egemenlik",
+          "Sömürgecilik"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Cepheler",
+        "text": "Doğu Cephesi'nde Türk ordusunun komutanı kimdi?",
+        "options": [
+          "Kâzım Karabekir",
+          "İsmet İnönü",
+          "Ali Fuat Cebesoy",
+          "Fevzi Çakmak"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Cepheler",
+        "text": "Doğu Cephesi'ndeki başarı sonucunda hangi antlaşma imzalandı?",
+        "options": [
+          "Mudanya",
+          "Mondros",
+          "Gümrü",
+          "Lozan"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Cepheler",
+        "text": "Güney Cephesi'nde halkın işgallere karşı oluşturduğu yerel güçlere ne denir?",
+        "options": [
+          "Mebusan",
+          "Yeniçeri",
+          "Divan",
+          "Kuvayımilliye"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Cepheler",
+        "text": "Birinci İnönü Savaşı hangi cephede gerçekleşti?",
+        "options": [
+          "Kafkas",
+          "Batı",
+          "Doğu",
+          "Güney"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Cepheler",
+        "text": "Sakarya Meydan Muharebesi'nin ardından Mustafa Kemal'e hangi unvanlar verildi?",
+        "options": [
+          "Vezir ve sadrazam",
+          "Halife ve başvekil",
+          "Gazi ve mareşal",
+          "Paşa ve padişah"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Cepheler",
+        "text": "Büyük Taarruz hangi yıl gerçekleşti?",
+        "options": [
+          "1919",
+          "1920",
+          "1922",
+          "1923"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Antlaşmalar",
+        "text": "Mudanya Ateşkes Antlaşması hangi süreçte imzalandı?",
+        "options": [
+          "Cumhuriyet ilanından sonra",
+          "Birinci Dünya Savaşı öncesinde",
+          "Millî Mücadele'nin askerî zaferinden sonra",
+          "Balkan Savaşları sırasında"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Antlaşmalar",
+        "text": "Lozan Barış Antlaşması hangi tarihte imzalandı?",
+        "options": [
+          "24 Temmuz 1923",
+          "23 Nisan 1920",
+          "30 Ekim 1918",
+          "10 Ağustos 1920"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Millî Mücadele",
+        "text": "Tekâlif-i Milliye Emirleri'nin amacı nedir?",
+        "options": [
+          "İşgalleri desteklemek",
+          "Saltanatı güçlendirmek",
+          "Ordunun ihtiyaçlarını karşılamak",
+          "Meclisi kapatmak"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Millî Mücadele",
+        "text": "Kuvayımilliye birliklerinden düzenli orduya geçilmesinin temel amacı nedir?",
+        "options": [
+          "İşgalleri kabul etmek",
+          "Halkı silahsız bırakmak",
+          "Askerî mücadeleyi disiplinli yürütmek",
+          "Meclisi kaldırmak"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Millî Mücadele",
+        "text": "Mondros Ateşkes Antlaşması hangi savaşın sonunda imzalandı?",
+        "options": [
+          "Birinci Dünya Savaşı",
+          "Kırım Savaşı",
+          "İkinci Dünya Savaşı",
+          "Kurtuluş Savaşı"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Millî Mücadele",
+        "text": "Temsil Heyeti'nin Ankara'ya gelmesi hangi süreci kolaylaştırdı?",
+        "options": [
+          "İşgalin genişlemesini",
+          "Saltanatın güçlenmesini",
+          "Millî Mücadele'nin merkezden yönetilmesini",
+          "Manda yönetimini"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Antlaşmalar",
+        "text": "Sevr Antlaşması'na TBMM'nin karşı çıkmasının nedeni nedir?",
+        "options": [
+          "Eğitimi yaygınlaştırması",
+          "Bağımsızlığı ve toprak bütünlüğünü tehdit etmesi",
+          "Ticareti kolaylaştırması",
+          "Millî egemenliği güçlendirmesi"
+        ],
+        "answer": 1,
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-9-08",
+    "grade": 9,
+    "subject": "Arapça",
+    "title": "9. Sınıf Arapça – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "Selamlaşma",
+        "text": "السلام عليكم ifadesinin Türkçesi nedir?",
+        "options": [
+          "İyi geceler",
+          "Günaydın",
+          "Selamünaleyküm",
+          "Teşekkürler"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Selamlaşma",
+        "text": "صباح الخير ne demektir?",
+        "options": [
+          "Hoşça kal",
+          "Günaydın",
+          "Özür dilerim",
+          "İyi geceler"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Selamlaşma",
+        "text": "مساء الخير ne demektir?",
+        "options": [
+          "Görüşürüz",
+          "İyi akşamlar",
+          "Günaydın",
+          "Evet"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Selamlaşma",
+        "text": "شكرا ne demektir?",
+        "options": [
+          "Teşekkürler",
+          "Merhaba",
+          "Hayır",
+          "Lütfen"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Zamirler",
+        "text": "أنا hangi kişi zamiridir?",
+        "options": [
+          "Sen",
+          "O",
+          "Ben",
+          "Biz"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Zamirler",
+        "text": "نحن ne demektir?",
+        "options": [
+          "Ben",
+          "Biz",
+          "Onlar",
+          "Siz"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Zamirler",
+        "text": "هو hangi zamirdir?",
+        "options": [
+          "Ben",
+          "Biz",
+          "O (erkek)",
+          "Sen (kadın)"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Zamirler",
+        "text": "هي hangi zamirdir?",
+        "options": [
+          "Ben",
+          "O (kadın)",
+          "Sen (erkek)",
+          "Biz"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İşaret isimleri",
+        "text": "هذا ne demektir?",
+        "options": [
+          "Bu (eril)",
+          "Biz",
+          "Şu (dişil)",
+          "Onlar"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İşaret isimleri",
+        "text": "هذه ne demektir?",
+        "options": [
+          "Bu (dişil)",
+          "Bu (eril)",
+          "Siz",
+          "Ben"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Okul",
+        "text": "كتاب kelimesinin anlamı nedir?",
+        "options": [
+          "Kitap",
+          "Kapı",
+          "Kalem",
+          "Defter"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Okul",
+        "text": "قلم kelimesinin anlamı nedir?",
+        "options": [
+          "Kitap",
+          "Masa",
+          "Kalem",
+          "Sınıf"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Okul",
+        "text": "مدرسة kelimesinin anlamı nedir?",
+        "options": [
+          "Ev",
+          "Okul",
+          "Sokak",
+          "Bahçe"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Okul",
+        "text": "طالب kelimesinin anlamı nedir?",
+        "options": [
+          "Doktor",
+          "Öğretmen",
+          "Mühendis",
+          "Erkek öğrenci"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Aile",
+        "text": "أب ne demektir?",
+        "options": [
+          "Kardeş",
+          "Anne",
+          "Dede",
+          "Baba"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Aile",
+        "text": "أم ne demektir?",
+        "options": [
+          "Amca",
+          "Teyze",
+          "Anne",
+          "Baba"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Sayılar",
+        "text": "واحد hangi sayıdır?",
+        "options": [
+          "3",
+          "2",
+          "4",
+          "1"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Sayılar",
+        "text": "ثلاثة hangi sayıdır?",
+        "options": [
+          "1",
+          "3",
+          "5",
+          "2"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Sayılar",
+        "text": "خمسة hangi sayıdır?",
+        "options": [
+          "9",
+          "7",
+          "3",
+          "5"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Soru sözcükleri",
+        "text": "أين ne demektir?",
+        "options": [
+          "Niçin",
+          "Ne zaman",
+          "Nerede",
+          "Kim"
+        ],
+        "answer": 2,
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-9-09",
+    "grade": 9,
+    "subject": "Biyoloji",
+    "title": "9. Sınıf Biyoloji – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "Canlıların ortak özellikleri",
+        "text": "Canlılarda yapım ve yıkım tepkimelerinin tümüne ne denir?",
+        "options": [
+          "Mutasyon",
+          "Sınıflandırma",
+          "Metabolizma",
+          "Adaptasyon"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Canlıların ortak özellikleri",
+        "text": "İç dengenin korunması hangi kavramdır?",
+        "options": [
+          "Sınıflandırma",
+          "Üreme",
+          "Evrim",
+          "Homeostazi"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Canlıların ortak özellikleri",
+        "text": "Canlıların çevresel değişikliklere karşı tepki vermesi nedir?",
+        "options": [
+          "Uyarılara tepki",
+          "Büyüme",
+          "Beslenme",
+          "Boşaltım"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Sınıflandırma",
+        "text": "Temel sınıflandırma birimi nedir?",
+        "options": [
+          "Cins",
+          "Takım",
+          "Familya",
+          "Tür"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Sınıflandırma",
+        "text": "İkili adlandırmada ilk sözcük neyi belirtir?",
+        "options": [
+          "Takım",
+          "Cins",
+          "Âlem",
+          "Familya"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Sınıflandırma",
+        "text": "Üç üst âlem sisteminde hangisi yer alır?",
+        "options": [
+          "Bitkiler",
+          "Arkea",
+          "Mantarlar",
+          "Hayvanlar"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Sınıflandırma",
+        "text": "Bakteriler hangi hücre yapısına sahiptir?",
+        "options": [
+          "Ökaryot",
+          "Çok çekirdekli",
+          "Prokaryot",
+          "Çekirdekli"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Sınıflandırma",
+        "text": "Mantarlar hangi hücre tipindedir?",
+        "options": [
+          "Prokaryot",
+          "Ökaryot",
+          "Çekirdeksiz",
+          "Hücresiz"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Sınıflandırma",
+        "text": "Virüsler neden konak hücreye ihtiyaç duyar?",
+        "options": [
+          "Çoğalmak için",
+          "Fotosentez yapmak için",
+          "Doku oluşturmak için",
+          "Kök geliştirmek için"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Biyoçeşitlilik",
+        "text": "Bir bölgede canlı türlerinin çeşitliliğine ne denir?",
+        "options": [
+          "Solunum",
+          "Homeostazi",
+          "Biyoçeşitlilik",
+          "Metabolizma"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Biyoçeşitlilik",
+        "text": "Doğal yaşam alanlarının korunması neyi destekler?",
+        "options": [
+          "Biyoçeşitliliği",
+          "Tür kaybını",
+          "Erozyonu",
+          "Kirliliği"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Temel bileşenler",
+        "text": "Su canlılarda hangi özelliğiyle önemlidir?",
+        "options": [
+          "Enzim olması",
+          "Kalıtsal bilgi taşıması",
+          "Protein olması",
+          "Çözücü olması"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Temel bileşenler",
+        "text": "Karbonhidratların temel görevlerinden biri nedir?",
+        "options": [
+          "Kalıtsal bilgiyi depolamak",
+          "Oksijen taşımak",
+          "Enerji sağlamak",
+          "Enzim olmak"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Temel bileşenler",
+        "text": "Proteinlerin yapı taşı nedir?",
+        "options": [
+          "Yağ asidi",
+          "Amino asit",
+          "Glikoz",
+          "Nükleotit"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Temel bileşenler",
+        "text": "DNA'nın yapı taşı nedir?",
+        "options": [
+          "Glikoz",
+          "Gliserol",
+          "Nükleotit",
+          "Amino asit"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Temel bileşenler",
+        "text": "Enzimlerin temel görevi nedir?",
+        "options": [
+          "Hücreyi parçalamak",
+          "Tepkimeleri hızlandırmak",
+          "Enerji üretimini durdurmak",
+          "DNA'yı yok etmek"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Temel bileşenler",
+        "text": "Yağların görevlerinden biri nedir?",
+        "options": [
+          "Genetik kod oluşturmak",
+          "Nötron taşımak",
+          "Uzun süreli enerji depolamak",
+          "Protein sentezlemek"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Bilimsel yöntem",
+        "text": "Test edilebilir geçici açıklama nedir?",
+        "options": [
+          "Gözlem",
+          "Kanun",
+          "Hipotez",
+          "Veri"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Bilimsel yöntem",
+        "text": "Deneyde değiştirilen etken nedir?",
+        "options": [
+          "Bağımsız değişken",
+          "Sabit değişken",
+          "Bağımlı değişken",
+          "Sonuç"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Bilimsel yöntem",
+        "text": "Deneyde ölçülen sonuç hangi değişkendir?",
+        "options": [
+          "Bağımlı değişken",
+          "Sabit etken",
+          "Kontrol grubu",
+          "Bağımsız değişken"
+        ],
+        "answer": 0,
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-9-10",
+    "grade": 9,
+    "subject": "Coğrafya",
+    "title": "9. Sınıf Coğrafya – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "Harita",
+        "text": "Haritadaki küçültme oranına ne denir?",
+        "options": [
+          "Ölçek",
+          "İzohips",
+          "Boylam",
+          "Enlem"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Harita",
+        "text": "1:100000 ölçekli haritada 1 cm gerçekte kaç km'dir?",
+        "options": [
+          "100",
+          "0,1",
+          "1",
+          "10"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Harita",
+        "text": "1:50000 ölçekli haritada 2 cm gerçekte kaç km'dir?",
+        "options": [
+          "2",
+          "10",
+          "5",
+          "1"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Harita",
+        "text": "Eş yükselti eğrilerine ne denir?",
+        "options": [
+          "İzobar",
+          "Meridyen",
+          "İzohips",
+          "İzoterm"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Harita",
+        "text": "İzohipslerin sıklaştığı yerde eğim nasıldır?",
+        "options": [
+          "Fazla",
+          "Sıfır",
+          "Belirsiz",
+          "Az"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Konum",
+        "text": "Ekvatorun enlemi kaç derecedir?",
+        "options": [
+          "0",
+          "90",
+          "180",
+          "45"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Konum",
+        "text": "Başlangıç meridyeni nereden geçer?",
+        "options": [
+          "Greenwich",
+          "Kuzey Kutbu",
+          "Ekvator",
+          "Roma"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Konum",
+        "text": "İki meridyen arasında yerel saat farkı kaç dakikadır?",
+        "options": [
+          "24",
+          "15",
+          "60",
+          "4"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Konum",
+        "text": "30° doğu ile 45° doğu arasında kaç dakika yerel saat farkı vardır?",
+        "options": [
+          "30",
+          "60",
+          "120",
+          "15"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Atmosfer",
+        "text": "Hava olayları büyük ölçüde hangi katmanda gerçekleşir?",
+        "options": [
+          "Termosfer",
+          "Troposfer",
+          "Ekzosfer",
+          "Mezosfer"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Atmosfer",
+        "text": "Ozon tabakasının yoğunlaştığı katman hangisidir?",
+        "options": [
+          "Troposfer",
+          "Stratosfer",
+          "Ekzosfer",
+          "Mezosfer"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İklim",
+        "text": "Uzun yıllar boyunca gözlenen atmosfer koşulları nedir?",
+        "options": [
+          "Hava durumu",
+          "Nem",
+          "İklim",
+          "Rüzgâr"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "İklim",
+        "text": "Bir yerde kısa süreli atmosfer koşulları nedir?",
+        "options": [
+          "Jeoloji",
+          "Hava durumu",
+          "İklim",
+          "Bitki örtüsü"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İklim",
+        "text": "Sıcaklık genel olarak yükselti arttıkça nasıl değişir?",
+        "options": [
+          "Artar",
+          "Azalır",
+          "Değişmez",
+          "Sıfır olur"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İklim",
+        "text": "Rüzgâr genel olarak hangi yönde eser?",
+        "options": [
+          "Yüksek basınçtan alçak basınca",
+          "Alçak basınçtan yüksek basınca",
+          "Yalnız kuzeye",
+          "Yalnız güneye"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İklim",
+        "text": "Eş basınç eğrilerine ne denir?",
+        "options": [
+          "İzobar",
+          "İzohips",
+          "Paralel",
+          "İzoterm"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İklim",
+        "text": "Eş sıcaklık eğrilerine ne denir?",
+        "options": [
+          "İzoterm",
+          "İzobar",
+          "İzohips",
+          "Meridyen"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İklim",
+        "text": "Bağıl nem yüzde 100 olduğunda hava hangi duruma ulaşır?",
+        "options": [
+          "Doygunluk",
+          "Donma zorunluluğu",
+          "Basınçsızlık",
+          "Kuraklık"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İklim",
+        "text": "Yamaç boyunca yükselen nemli havanın soğumasıyla oluşan yağış nedir?",
+        "options": [
+          "Çiy",
+          "Konveksiyonel yağış",
+          "Cephe yağışı",
+          "Yamaç yağışı"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "İklim",
+        "text": "Isınan havanın yükselmesiyle oluşan yağış nedir?",
+        "options": [
+          "Kırağı",
+          "Cephe",
+          "Yamaç",
+          "Konveksiyonel"
+        ],
+        "answer": 3,
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-9-11",
+    "grade": 9,
+    "subject": "Fizik",
+    "title": "9. Sınıf Fizik – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "Hareket",
+        "text": "Konum değişiminin zamana oranı hangi büyüklüktür?",
+        "options": [
+          "Kuvvet",
+          "Ortalama hız",
+          "Kütle",
+          "Enerji"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Hareket",
+        "text": "Alınan yolun zamana oranı nedir?",
+        "options": [
+          "Ağırlık",
+          "İvme",
+          "Ortalama sürat",
+          "Momentum"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Hareket",
+        "text": "120 m yolu 10 s'de alan cismin ortalama sürati nedir?",
+        "options": [
+          "1,2 m/s",
+          "12 m/s",
+          "120 m/s",
+          "10 m/s"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Hareket",
+        "text": "Hızı 5 m/s olan cisim 4 s sabit hızla kaç metre yer değiştirir?",
+        "options": [
+          "1,25",
+          "9",
+          "20",
+          "25"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Hareket",
+        "text": "Başladığı noktaya dönen cismin yer değiştirmesi nedir?",
+        "options": [
+          "Alınan yol",
+          "Sürat",
+          "0",
+          "Kütle"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Hareket",
+        "text": "Hız hangi tür büyüklüktür?",
+        "options": [
+          "Skaler",
+          "Temel",
+          "Vektörel",
+          "Boyutsuz"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Hareket",
+        "text": "Sürat hangi tür büyüklüktür?",
+        "options": [
+          "Vektörel",
+          "Skaler",
+          "Boyutsuz",
+          "Yönlü"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Hareket",
+        "text": "Hız değişiminin zamana oranı nedir?",
+        "options": [
+          "Sürat",
+          "Kütle",
+          "Yol",
+          "İvme"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Hareket",
+        "text": "Hızı 2 m/s'den 8 m/s'ye 3 s'de çıkan cismin ortalama ivmesi nedir?",
+        "options": [
+          "6 m/s²",
+          "2 m/s²",
+          "3 m/s²",
+          "10 m/s²"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Hareket",
+        "text": "Sabit hızla doğrusal hareket eden cismin ivmesi nedir?",
+        "options": [
+          "0",
+          "Yolu kadar",
+          "Hızı kadar",
+          "1"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Vektörler",
+        "text": "Aynı yönde 3 N ve 4 N kuvvetin bileşkesi nedir?",
+        "options": [
+          "7 N",
+          "12 N",
+          "1 N",
+          "0 N"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Vektörler",
+        "text": "Zıt yönde 9 N ve 4 N kuvvetin bileşke büyüklüğü nedir?",
+        "options": [
+          "36 N",
+          "0 N",
+          "5 N",
+          "13 N"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Vektörler",
+        "text": "Bir vektörü tanımlamak için büyüklüğün yanında ne gerekir?",
+        "options": [
+          "Kütle",
+          "Hacim",
+          "Yön",
+          "Sıcaklık"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Temel etkileşimler",
+        "text": "Gezegenleri yörüngede tutan temel etkileşim hangisidir?",
+        "options": [
+          "Güçlü nükleer",
+          "Zayıf nükleer",
+          "Kütleçekim",
+          "Sürtünme"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Temel etkileşimler",
+        "text": "Elektrik yüklü cisimler arasında hangi temel etkileşim vardır?",
+        "options": [
+          "Elektromanyetik",
+          "Yalnız kütleçekim",
+          "Kaldırma",
+          "Sürtünme"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Temel etkileşimler",
+        "text": "Atom çekirdeğinde nükleonları bir arada tutan etkileşim hangisidir?",
+        "options": [
+          "Sürtünme",
+          "Zayıf nükleer",
+          "Güçlü nükleer",
+          "Kütleçekim"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Ölçme",
+        "text": "SI uzunluk birimi nedir?",
+        "options": [
+          "Metre",
+          "Gram",
+          "Saniye",
+          "Litre"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Ölçme",
+        "text": "SI zaman birimi nedir?",
+        "options": [
+          "Saat",
+          "Dakika",
+          "Gün",
+          "Saniye"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Hareket",
+        "text": "Konum-zaman grafiğinin eğimi neyi verir?",
+        "options": [
+          "Kuvvet",
+          "Hız",
+          "Kütle",
+          "Sıcaklık"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Hareket",
+        "text": "Hız-zaman grafiğinin eğimi neyi verir?",
+        "options": [
+          "Enerji",
+          "İvme",
+          "Konum",
+          "Kütle"
+        ],
+        "answer": 1,
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-9-12",
+    "grade": 9,
+    "subject": "Kimya",
+    "title": "9. Sınıf Kimya – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "Atom",
+        "text": "Atom numarası hangi parçacık sayısına eşittir?",
+        "options": [
+          "Proton",
+          "Toplam nükleon",
+          "Orbital",
+          "Nötron"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Atom",
+        "text": "Nötr atomda proton sayısı neye eşittir?",
+        "options": [
+          "Nötron sayısı",
+          "Elektron sayısı",
+          "Kütle numarası",
+          "Katman sayısı"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Atom",
+        "text": "Kütle numarası nasıl bulunur?",
+        "options": [
+          "Elektron + nötron",
+          "Proton + elektron",
+          "Proton − nötron",
+          "Proton + nötron"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Atom",
+        "text": "Proton sayısı 11 nötron sayısı 12 olan atomun kütle numarası nedir?",
+        "options": [
+          "23",
+          "1",
+          "12",
+          "11"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Atom",
+        "text": "Aynı elementin nötron sayıları farklı atomlarına ne denir?",
+        "options": [
+          "Bileşik",
+          "Molekül",
+          "İzotop",
+          "İyon"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Atom",
+        "text": "Elektronun yükü nedir?",
+        "options": [
+          "Negatif",
+          "Nötr",
+          "Değişken",
+          "Pozitif"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Orbitaller",
+        "text": "Bir orbital en fazla kaç elektron alır?",
+        "options": [
+          "6",
+          "8",
+          "4",
+          "2"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Orbitaller",
+        "text": "s alt kabuğunda kaç orbital bulunur?",
+        "options": [
+          "1",
+          "5",
+          "3",
+          "2"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Orbitaller",
+        "text": "p alt kabuğunda kaç orbital bulunur?",
+        "options": [
+          "1",
+          "3",
+          "5",
+          "2"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Orbitaller",
+        "text": "p alt kabuğu en fazla kaç elektron alır?",
+        "options": [
+          "2",
+          "10",
+          "14",
+          "6"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Periyodik tablo",
+        "text": "Yatay sıralara ne denir?",
+        "options": [
+          "Orbital",
+          "Periyot",
+          "İyon",
+          "Grup"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Periyodik tablo",
+        "text": "Dikey sütunlara ne denir?",
+        "options": [
+          "Bağ",
+          "Grup",
+          "Katman",
+          "Periyot"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Periyodik tablo",
+        "text": "Aynı gruptaki ana grup elementlerinde genellikle hangi özellik benzerdir?",
+        "options": [
+          "Değerlik elektron sayısı",
+          "Kütle numarası",
+          "Nötron sayısı",
+          "Proton sayısı"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Periyodik özellikler",
+        "text": "Bir periyotta soldan sağa atom yarıçapı genel olarak nasıl değişir?",
+        "options": [
+          "Sabit",
+          "Azalır",
+          "Artar",
+          "Sıfır olur"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Periyodik özellikler",
+        "text": "Bir grupta yukarıdan aşağıya atom yarıçapı genel olarak nasıl değişir?",
+        "options": [
+          "Artar",
+          "Azalır",
+          "Sabit",
+          "Sıfır olur"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İyon",
+        "text": "Elektron veren atom hangi iyonu oluşturur?",
+        "options": [
+          "Nötron",
+          "Anyon",
+          "Katyon",
+          "İzotop"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "İyon",
+        "text": "Elektron alan atom hangi iyonu oluşturur?",
+        "options": [
+          "Proton",
+          "Katyon",
+          "İzotop",
+          "Anyon"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "İyon",
+        "text": "Na⁺ iyonu nötr Na atomuna göre kaç elektron kaybetmiştir?",
+        "options": [
+          "1",
+          "3",
+          "0",
+          "2"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Kimyasal bağ",
+        "text": "İyonik bağ temel olarak hangi çekimle oluşur?",
+        "options": [
+          "Kütleçekim",
+          "Zıt yüklü iyonların çekimi",
+          "Işığın kırılması",
+          "Nötronların itmesi"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Kimyasal bağ",
+        "text": "Kovalent bağ nasıl oluşur?",
+        "options": [
+          "Çekirdeğin parçalanması",
+          "Nötron aktarılması",
+          "Proton aktarılması",
+          "Elektronların ortaklaşa kullanılması"
+        ],
+        "answer": 3,
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-9-13",
+    "grade": 9,
+    "subject": "Kur’an-ı Kerim",
+    "title": "9. Sınıf Kur’an-ı Kerim – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "Kur'an bilgisi",
+        "text": "Kur'an'ın ilk suresi hangisidir?",
+        "options": [
+          "İhlâs",
+          "Fâtiha",
+          "Nâs",
+          "Bakara"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Kur'an bilgisi",
+        "text": "Kur'an'ın son suresi hangisidir?",
+        "options": [
+          "Nâs",
+          "Felak",
+          "Kevser",
+          "Fâtiha"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Kur'an bilgisi",
+        "text": "Kur'an kaç sureden oluşur?",
+        "options": [
+          "120",
+          "114",
+          "110",
+          "100"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Kur'an bilgisi",
+        "text": "Kur'an'ın indirilmeye başlandığı ay hangisidir?",
+        "options": [
+          "Ramazan",
+          "Şevval",
+          "Safer",
+          "Recep"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Kur'an bilgisi",
+        "text": "İlk vahyin geldiği mağara hangisidir?",
+        "options": [
+          "Ashab-ı Kehf",
+          "Uhud",
+          "Sevr",
+          "Hira"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Kur'an bilgisi",
+        "text": "Kur'an'ın bölümlerinden her birine ne denir?",
+        "options": [
+          "Fıkıh",
+          "Hadis",
+          "Siyer",
+          "Sure"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Kur'an bilgisi",
+        "text": "Surelerin içindeki anlamlı birimlere ne denir?",
+        "options": [
+          "Dua",
+          "Ayet",
+          "Rükû",
+          "Hadis"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Kur'an bilgisi",
+        "text": "Kur'an'ın otuz bölümünden her birine ne denir?",
+        "options": [
+          "Tefsir",
+          "Meal",
+          "Sure",
+          "Cüz"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Tecvit",
+        "text": "Kur'an'ı harflerin hakkını vererek okumayı öğreten ilim nedir?",
+        "options": [
+          "Tecvit",
+          "Siyer",
+          "Fıkıh",
+          "Kelam"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Tecvit",
+        "text": "Harflerin çıkış yerlerine ne denir?",
+        "options": [
+          "Meal",
+          "Mahreç",
+          "Sure",
+          "Cüz"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Tecvit",
+        "text": "Harekesiz harfi gösteren işaret nedir?",
+        "options": [
+          "Ötre",
+          "Üstün",
+          "Esre",
+          "Cezim"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Tecvit",
+        "text": "Harf üzerine gelen şedde neyi gösterir?",
+        "options": [
+          "Harf değişir",
+          "Harf okunmaz",
+          "Harf iki kez okunur",
+          "Harf uzatılmaz"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Tecvit",
+        "text": "Üstün harekesi genel olarak hangi sesi verir?",
+        "options": [
+          "İ",
+          "O",
+          "U/ü",
+          "A/e"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Tecvit",
+        "text": "Esre harekesi genel olarak hangi sesi verir?",
+        "options": [
+          "O",
+          "A",
+          "İ",
+          "U"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Tecvit",
+        "text": "Ötre harekesi genel olarak hangi sesi verir?",
+        "options": [
+          "E",
+          "A",
+          "İ",
+          "U/ü"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Tecvit",
+        "text": "Med kavramı neyi ifade eder?",
+        "options": [
+          "Harf değiştirme",
+          "Sesi uzatma",
+          "Sesi kesme",
+          "Harf silme"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Tecvit",
+        "text": "Vakıf ne demektir?",
+        "options": [
+          "Sesi yükseltmek",
+          "Harf eklemek",
+          "Süratlenmek",
+          "Okuyuşta durmak"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Kur'an bilgisi",
+        "text": "Kur'an'ın Türkçe anlam aktarımına ne denir?",
+        "options": [
+          "Meal",
+          "Cüz",
+          "Mahreç",
+          "Tecvit"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Kur'an bilgisi",
+        "text": "Ayetleri açıklayan ilim hangisidir?",
+        "options": [
+          "Nahiv",
+          "Sarf",
+          "Siyer",
+          "Tefsir"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Okuma adabı",
+        "text": "Kur'an okumaya başlamadan önce hangi ifade okunur?",
+        "options": [
+          "Ezan",
+          "Tekbir zorunlu",
+          "Yalnız selam",
+          "Eûzü besmele"
+        ],
+        "answer": 3,
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-9-14",
+    "grade": 9,
+    "subject": "Matematik",
+    "title": "9. Sınıf Matematik – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "Mutlak değer",
+        "text": "|x -2| = 7 denkleminin çözüm kümesi nedir?",
+        "image": "",
+        "options": [
+          "{-6, 9}",
+          "{-5, 10}",
+          "{2}",
+          "{-5, 9}"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Doğrusal fonksiyonlar",
+        "text": "f(x) = 5x -3 ise f(4) kaçtır?",
+        "image": "",
+        "options": [
+          "16",
+          "18",
+          "20",
+          "17"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Doğrusal eşitsizlikler",
+        "text": "3x +4 > 19 eşitsizliğinin çözümü nedir?",
+        "image": "",
+        "options": [
+          "x > 4",
+          "x > 6",
+          "x < 5",
+          "x > 5"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Doğrusal fonksiyonlar",
+        "text": "f(x) = 2x -5 ise f(7) kaçtır?",
+        "image": "",
+        "options": [
+          "10",
+          "12",
+          "9",
+          "8"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Doğrusal eşitsizlikler",
+        "text": "-3x +2 > -10 eşitsizliğinin çözümü nedir?",
+        "image": "",
+        "options": [
+          "x > 4",
+          "x < 3",
+          "x < 4",
+          "x < 5"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Üçgenlerde açılar",
+        "text": "Bir üçgenin iki iç açısı 70° ve 45° ise üçüncü iç açısı kaç derecedir?",
+        "image": "",
+        "options": [
+          "75",
+          "65",
+          "60",
+          "70"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Üçgenlerde açılar",
+        "text": "Bir üçgenin iki iç açısı 50° ve 60° ise üçüncü iç açısı kaç derecedir?",
+        "image": "",
+        "options": [
+          "75",
+          "70",
+          "65",
+          "80"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Doğrusal denklemler",
+        "text": "3x +1 = 13 denkleminin çözümü nedir?",
+        "image": "",
+        "options": [
+          "5",
+          "6",
+          "4",
+          "3"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Üçgenlerde açılar",
+        "text": "Bir üçgenin iki iç açısı 35° ve 75° ise üçüncü iç açısı kaç derecedir?",
+        "image": "",
+        "options": [
+          "70",
+          "80",
+          "75",
+          "65"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "Doğrusal eşitsizlikler",
+        "text": "-2x +5 > -1 eşitsizliğinin çözümü nedir?",
+        "image": "",
+        "options": [
+          "x > 3",
+          "x < 2",
+          "x < 4",
+          "x < 3"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Doğrusal denklemler",
+        "text": "7x +2 = 16 denkleminin çözümü nedir?",
+        "image": "",
+        "options": [
+          "2",
+          "4",
+          "3",
+          "1"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "Mutlak değer",
+        "text": "|x -3| = 5 denkleminin çözüm kümesi nedir?",
+        "image": "",
+        "options": [
+          "{-2, 9}",
+          "{3}",
+          "{-3, 8}",
+          "{-2, 8}"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Doğrusal denklemler",
+        "text": "-3x +5 = -1 denkleminin çözümü nedir?",
+        "image": "",
+        "options": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Doğrusal eşitsizlikler",
+        "text": "-5x -2 > -17 eşitsizliğinin çözümü nedir?",
+        "image": "",
+        "options": [
+          "x < 2",
+          "x < 3",
+          "x > 3",
+          "x < 4"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Doğrusal fonksiyonlar",
+        "text": "f(x) = -3x +8 ise f(2) kaçtır?",
+        "image": "",
+        "options": [
+          "3",
+          "5",
+          "1",
+          "2"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Üçgenlerde açılar",
+        "text": "Bir üçgenin iki iç açısı 40° ve 65° ise üçüncü iç açısı kaç derecedir?",
+        "image": "",
+        "options": [
+          "85",
+          "70",
+          "75",
+          "80"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Doğrusal denklemler",
+        "text": "4x -3 = 5 denkleminin çözümü nedir?",
+        "image": "",
+        "options": [
+          "3",
+          "1",
+          "2",
+          "4"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Doğrusal fonksiyonlar",
+        "text": "f(x) = 2x +3 ise f(4) kaçtır?",
+        "image": "",
+        "options": [
+          "11",
+          "10",
+          "12",
+          "14"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "Mutlak değer",
+        "text": "|x -1| = 9 denkleminin çözüm kümesi nedir?",
+        "image": "",
+        "options": [
+          "{1}",
+          "{-8, 11}",
+          "{-8, 10}",
+          "{-9, 10}"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Doğrusal eşitsizlikler",
+        "text": "4x -1 > 7 eşitsizliğinin çözümü nedir?",
+        "image": "",
+        "options": [
+          "x < 2",
+          "x > 1",
+          "x > 2",
+          "x > 3"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Doğrusal denklemler",
+        "text": "2x +4 = 14 denkleminin çözümü nedir?",
+        "image": "",
+        "options": [
+          "6",
+          "5",
+          "7",
+          "4"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Doğrusal denklemler",
+        "text": "5x +2 = 17 denkleminin çözümü nedir?",
+        "image": "",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Üçgenlerde açılar",
+        "text": "Bir üçgenin iki iç açısı 55° ve 75° ise üçüncü iç açısı kaç derecedir?",
+        "image": "",
+        "options": [
+          "55",
+          "50",
+          "60",
+          "45"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Doğrusal fonksiyonlar",
+        "text": "f(x) = 3x -2 ise f(5) kaçtır?",
+        "image": "",
+        "options": [
+          "14",
+          "16",
+          "12",
+          "13"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Mutlak değer",
+        "text": "|x -5| = 2 denkleminin çözüm kümesi nedir?",
+        "image": "",
+        "options": [
+          "{3, 7}",
+          "{3, 8}",
+          "{5}",
+          "{2, 7}"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "Üçgenlerde açılar",
+        "text": "Bir üçgenin iki iç açısı 25° ve 95° ise üçüncü iç açısı kaç derecedir?",
+        "image": "",
+        "options": [
+          "65",
+          "55",
+          "70",
+          "60"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Mutlak değer",
+        "text": "|x +2| = 6 denkleminin çözüm kümesi nedir?",
+        "image": "",
+        "options": [
+          "{-2}",
+          "{-8, 5}",
+          "{-8, 4}",
+          "{-9, 4}"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Mutlak değer",
+        "text": "|x +5| = 2 denkleminin çözüm kümesi nedir?",
+        "image": "",
+        "options": [
+          "{-8, -3}",
+          "{-7, -2}",
+          "{-5}",
+          "{-7, -3}"
+        ],
+        "answer": 3
+      },
+      {
+        "topic": "Doğrusal fonksiyonlar",
+        "text": "f(x) = 4x +1 ise f(2) kaçtır?",
+        "image": "",
+        "options": [
+          "10",
+          "8",
+          "9",
+          "12"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Doğrusal denklemler",
+        "text": "-2x +6 = -2 denkleminin çözümü nedir?",
+        "image": "",
+        "options": [
+          "3",
+          "4",
+          "6",
+          "5"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Doğrusal fonksiyonlar",
+        "text": "f(x) = -2x +7 ise f(3) kaçtır?",
+        "image": "",
+        "options": [
+          "0",
+          "2",
+          "1",
+          "4"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Doğrusal eşitsizlikler",
+        "text": "5x +3 > 23 eşitsizliğinin çözümü nedir?",
+        "image": "",
+        "options": [
+          "x < 4",
+          "x > 4",
+          "x > 3",
+          "x > 5"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Mutlak değer",
+        "text": "|x -7| = 4 denkleminin çözüm kümesi nedir?",
+        "image": "",
+        "options": [
+          "{3, 11}",
+          "{3, 12}",
+          "{7}",
+          "{2, 11}"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "Üçgenlerde açılar",
+        "text": "Bir üçgenin iki iç açısı 30° ve 80° ise üçüncü iç açısı kaç derecedir?",
+        "image": "",
+        "options": [
+          "70",
+          "65",
+          "80",
+          "75"
+        ],
+        "answer": 0
+      },
+      {
+        "topic": "Doğrusal eşitsizlikler",
+        "text": "2x +1 > 7 eşitsizliğinin çözümü nedir?",
+        "image": "",
+        "options": [
+          "x > 2",
+          "x > 3",
+          "x < 3",
+          "x > 4"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Mutlak değer",
+        "text": "|x +4| = 3 denkleminin çözüm kümesi nedir?",
+        "image": "",
+        "options": [
+          "{-8, -1}",
+          "{-7, -1}",
+          "{-4}",
+          "{-7, 0}"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Doğrusal fonksiyonlar",
+        "text": "f(x) = 6x +2 ise f(3) kaçtır?",
+        "image": "",
+        "options": [
+          "19",
+          "20",
+          "23",
+          "21"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Doğrusal denklemler",
+        "text": "6x -1 = 17 denkleminin çözümü nedir?",
+        "image": "",
+        "options": [
+          "4",
+          "3",
+          "5",
+          "2"
+        ],
+        "answer": 1
+      },
+      {
+        "topic": "Üçgenlerde açılar",
+        "text": "Bir üçgenin iki iç açısı 45° ve 55° ise üçüncü iç açısı kaç derecedir?",
+        "image": "",
+        "options": [
+          "75",
+          "85",
+          "80",
+          "90"
+        ],
+        "answer": 2
+      },
+      {
+        "topic": "Doğrusal eşitsizlikler",
+        "text": "-4x +1 > -7 eşitsizliğinin çözümü nedir?",
+        "image": "",
+        "options": [
+          "x < 1",
+          "x < 3",
+          "x > 2",
+          "x < 2"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-9-15",
+    "grade": 9,
+    "subject": "Sağlık Bilgisi ve Trafik Kültürü",
+    "title": "9. Sınıf Sağlık Bilgisi ve Trafik Kültürü – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "Sağlık",
+        "text": "El yıkamanın temel yararı nedir?",
+        "options": [
+          "Enfeksiyon riskini azaltmak",
+          "Kırığı tedavi etmek",
+          "Görmeyi iyileştirmek",
+          "Boy uzatmak"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Sağlık",
+        "text": "Dengeli beslenmenin amacı nedir?",
+        "options": [
+          "Sadece protein tüketmek",
+          "Öğünleri atlamak",
+          "Gerekli besin ögelerini yeterli almak",
+          "Hiç yağ tüketmemek"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Sağlık",
+        "text": "Düzenli uykunun yararı nedir?",
+        "options": [
+          "Su ihtiyacını yok etmek",
+          "Dinlenme ve dikkat desteği",
+          "Beslenmeyi gereksiz kılmak",
+          "Hastalıkların tümünü önlemek"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Sağlık",
+        "text": "Aşıların temel amacı nedir?",
+        "options": [
+          "Tüm hastalıkları tedavi etmek",
+          "Kırıkları iyileştirmek",
+          "Boyu uzatmak",
+          "Belirli enfeksiyonlara karşı bağışıklığı desteklemek"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Sağlık",
+        "text": "Diş sağlığını korumak için hangisi uygundur?",
+        "options": [
+          "Sık şeker tüketmek",
+          "Kontrolleri ertelemek",
+          "Düzenli diş fırçalamak",
+          "Dişleri hiç temizlememek"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Sağlık",
+        "text": "Fiziksel aktivitenin yararlarından biri nedir?",
+        "options": [
+          "Her hastalığı iyileştirmek",
+          "Uyku ihtiyacını tamamen kaldırmak",
+          "Kalp ve kas sağlığını desteklemek",
+          "Su ihtiyacını azaltmak"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "İlk yardım",
+        "text": "Türkiye'de acil çağrı numarası nedir?",
+        "options": [
+          "112",
+          "911",
+          "1555",
+          "1100"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İlk yardım",
+        "text": "Bir kazada ilk olarak ne değerlendirilmelidir?",
+        "options": [
+          "Fotoğraf çekimi",
+          "Kazazedenin telefonu",
+          "Olay yeri güvenliği",
+          "Aracın markası"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "İlk yardım",
+        "text": "İlk yardımın amacı nedir?",
+        "options": [
+          "Ameliyat yapmak",
+          "Yaşamı korumak ve kötüleşmeyi önlemek",
+          "Kesin teşhis koymak",
+          "Reçete yazmak"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İlk yardım",
+        "text": "Bilinmeyen bir ilacı yaralıya vermek doğru mudur?",
+        "options": [
+          "Yalnız gece",
+          "Yalnız okulda",
+          "Her zaman",
+          "Hayır"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Trafik",
+        "text": "Araçta emniyet kemeri neden takılır?",
+        "options": [
+          "Görüşü kapatmak",
+          "Yakıtı artırmak",
+          "Hızı artırmak",
+          "Yaralanma riskini azaltmak"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Trafik",
+        "text": "Kırmızı trafik ışığı ne anlama gelir?",
+        "options": [
+          "Sollama yap",
+          "Hızlan",
+          "Dur",
+          "Park et"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Trafik",
+        "text": "Yaya hangi alanı kullanmalıdır?",
+        "options": [
+          "Emniyet şeridi",
+          "Yaya geçidi",
+          "Otoyol orta şeridi",
+          "Bisiklet yarış yolu"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Trafik",
+        "text": "Sürücünün araç kullanırken telefonla ilgilenmesi neyi artırır?",
+        "options": [
+          "Kaza riskini",
+          "Tepki hızını",
+          "Görüş mesafesini",
+          "Yol tutuşunu"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Trafik",
+        "text": "Yağışlı yolda takip mesafesi nasıl olmalıdır?",
+        "options": [
+          "Azaltılmalı",
+          "Önemsizdir",
+          "Artırılmalı",
+          "Sıfırlanmalı"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Trafik",
+        "text": "Bisiklet sürerken başı koruyan ekipman nedir?",
+        "options": [
+          "Kask",
+          "Gözlük kılıfı",
+          "Atkı",
+          "Saat"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Trafik",
+        "text": "Trafik işaretlerinin amacı nedir?",
+        "options": [
+          "Hızı sınırsız yapmak",
+          "Sürücüleri oyalamak",
+          "Yayaları engellemek",
+          "Güvenli ve düzenli ulaşım"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Trafik",
+        "text": "Yaya geçidinde karşıya geçmeden önce ne yapılmalıdır?",
+        "options": [
+          "Telefonla ilgilenilmeli",
+          "Araçların durduğundan emin olunmalı",
+          "Gözler kapatılmalı",
+          "Koşarak çıkılmalı"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Sağlık",
+        "text": "Zararlı alışkanlıklardan korunmada hangisi yararlıdır?",
+        "options": [
+          "Riskli ortamları artırmak",
+          "Akran baskısına uymak",
+          "Güvenilir destek ve sağlıklı etkinlikler",
+          "Sorunu gizlemek"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Sağlık",
+        "text": "Temiz su tüketimi neden önemlidir?",
+        "options": [
+          "Uyku gereksinimini yok eder",
+          "Vücut işlevlerini ve hijyeni destekler",
+          "Besinleri gereksiz kılar",
+          "Tüm hastalıkları önler"
+        ],
+        "answer": 1,
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-9-16",
+    "grade": 9,
+    "subject": "Tarih",
+    "title": "9. Sınıf Tarih – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "İlk Çağ",
+        "text": "Yazının icadı hangi uygarlıkla ilişkilendirilir?",
+        "options": [
+          "Sümerler",
+          "Frigler",
+          "Urartular",
+          "Hititler"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İlk Çağ",
+        "text": "Nil Nehri çevresinde gelişen uygarlık hangisidir?",
+        "options": [
+          "Çin",
+          "Mısır",
+          "İnka",
+          "Roma"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İlk Çağ",
+        "text": "Mezopotamya hangi iki nehir arasındadır?",
+        "options": [
+          "Tuna ve Ren",
+          "Seyhan ve Ceyhan",
+          "Dicle ve Fırat",
+          "Nil ve Ganj"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "İlk Çağ",
+        "text": "Hammurabi kanunları hangi uygarlığa aittir?",
+        "options": [
+          "Çin",
+          "Babil",
+          "Roma",
+          "Mısır"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İlk Çağ",
+        "text": "Kadeş Antlaşması hangi iki devlet arasındadır?",
+        "options": [
+          "Roma ve Pers",
+          "Urartu ve Frig",
+          "Hitit ve Mısır",
+          "Asur ve Lidya"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "İlk Çağ",
+        "text": "Parayı ilk kullanan uygarlık olarak hangisi bilinir?",
+        "options": [
+          "Lidyalılar",
+          "Mısırlılar",
+          "Fenikeliler",
+          "Sümerler"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İlk Çağ",
+        "text": "Alfabenin gelişiminde etkili olan denizci uygarlık hangisidir?",
+        "options": [
+          "Urartular",
+          "Frigler",
+          "Fenikeliler",
+          "Hititler"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "İlk Çağ",
+        "text": "Zigguratlar hangi bölgede yaygındı?",
+        "options": [
+          "Avustralya",
+          "Mezopotamya",
+          "İskandinavya",
+          "Amerika"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İlk Çağ",
+        "text": "Piramidler hangi uygarlıkla özdeşleşmiştir?",
+        "options": [
+          "Mısır",
+          "Asur",
+          "Lidya",
+          "Urartu"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Tarım devrimi",
+        "text": "Yerleşik hayata geçişi hızlandıran gelişme nedir?",
+        "options": [
+          "Telgraf",
+          "Buhar makinesi",
+          "Tarım",
+          "Matbaa"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Tarım devrimi",
+        "text": "Üretim fazlasının ortaya çıkması hangi faaliyeti geliştirir?",
+        "options": [
+          "Göçün zorunlu olması",
+          "Avcılığın zorunlu olması",
+          "Takas ve ticaret",
+          "Yazının yok olması"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Tarım devrimi",
+        "text": "Çatalhöyük hangi dönemin yerleşim örneğidir?",
+        "options": [
+          "Neolitik",
+          "Orta Çağ",
+          "Yeni Çağ",
+          "Sanayi Çağı"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İlk Çağ",
+        "text": "Anadolu'da başkenti Hattuşa olan devlet hangisidir?",
+        "options": [
+          "Lidya",
+          "Hitit",
+          "Frig",
+          "Urartu"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İlk Çağ",
+        "text": "Tuşpa hangi devletin başkentidir?",
+        "options": [
+          "Asur",
+          "Babil",
+          "Urartu",
+          "Hitit"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "İlk Çağ",
+        "text": "Gordion hangi uygarlığın merkezidir?",
+        "options": [
+          "Hitit",
+          "Sümer",
+          "Frig",
+          "Lidya"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Tarih yöntemi",
+        "text": "Bir olayı kendi döneminin koşullarıyla değerlendirmek neyi önler?",
+        "options": [
+          "Belge kullanımını",
+          "Kronolojiyi",
+          "Kaynak incelemesini",
+          "Anakronizmi"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Tarih yöntemi",
+        "text": "Kazılarda bulunan eski eserleri hangi bilim inceler?",
+        "options": [
+          "Meteoroloji",
+          "Genetik",
+          "Astronomi",
+          "Arkeoloji"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Tarih yöntemi",
+        "text": "Eski paraları inceleyen yardımcı bilim hangisidir?",
+        "options": [
+          "Filoloji",
+          "Nümizmatik",
+          "Epigrafi",
+          "Coğrafya"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Tarih yöntemi",
+        "text": "Olayları zaman sırasına koyan bilim hangisidir?",
+        "options": [
+          "Arkeoloji",
+          "Paleografya",
+          "Kronoloji",
+          "Antropoloji"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "İlk Çağ",
+        "text": "Şehir devletlerine Mezopotamya'da verilen ad nedir?",
+        "options": [
+          "Site",
+          "İmparatorluk",
+          "Kanton",
+          "Eyalet"
+        ],
+        "answer": 0,
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-9-17",
+    "grade": 9,
+    "subject": "Temel Dinî Bilgiler",
+    "title": "9. Sınıf Temel Dinî Bilgiler – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "İman",
+        "text": "İslam inancında Allah'ın birliğine ne denir?",
+        "options": [
+          "Sabır",
+          "Tevhid",
+          "Tevekkül",
+          "Tövbe"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İman",
+        "text": "İmanın şartları kaçtır?",
+        "options": [
+          "7",
+          "5",
+          "4",
+          "6"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "İman",
+        "text": "İslam'ın şartları kaçtır?",
+        "options": [
+          "7",
+          "5",
+          "3",
+          "6"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İman",
+        "text": "Vahyi peygamberlere ileten melek hangisidir?",
+        "options": [
+          "Cebrail",
+          "İsrafil",
+          "Mikail",
+          "Azrail"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İman",
+        "text": "Kur'an hangi peygambere indirilmiştir?",
+        "options": [
+          "Hz. İsa",
+          "Hz. Muhammed",
+          "Hz. Musa",
+          "Hz. Davud"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İman",
+        "text": "Tevrat hangi peygambere verilmiştir?",
+        "options": [
+          "Hz. Musa",
+          "Hz. İsa",
+          "Hz. Muhammed",
+          "Hz. Davud"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İman",
+        "text": "İncil hangi peygambere verilmiştir?",
+        "options": [
+          "Hz. Davud",
+          "Hz. Musa",
+          "Hz. İbrahim",
+          "Hz. İsa"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "İbadet",
+        "text": "Günde kaç vakit farz namaz vardır?",
+        "options": [
+          "4",
+          "5",
+          "3",
+          "6"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İbadet",
+        "text": "Ramazan ayında tutulan farz ibadet hangisidir?",
+        "options": [
+          "Kurban",
+          "Sadaka",
+          "Oruç",
+          "Hac"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "İbadet",
+        "text": "Maddi imkânı uygun Müslümanın malından belirli pay vermesi nedir?",
+        "options": [
+          "Teyemmüm",
+          "Abdest",
+          "Dua",
+          "Zekât"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "İbadet",
+        "text": "Namazda yönelinen yön hangisidir?",
+        "options": [
+          "Doğu",
+          "Kıble",
+          "Güney",
+          "Kuzey"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İbadet",
+        "text": "İbadetlerde samimiyet kavramı nedir?",
+        "options": [
+          "İhlas",
+          "Haset",
+          "Riya",
+          "Kibir"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "İbadet",
+        "text": "Su bulunmadığında uygun şartlarda yapılan temizlik nedir?",
+        "options": [
+          "Gusül",
+          "Teyemmüm",
+          "Ezan",
+          "Rükû"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "İbadet",
+        "text": "Namaz öncesinde belirli organları yıkamaya ne denir?",
+        "options": [
+          "Abdest",
+          "Oruç",
+          "Hac",
+          "Zekât"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Ahlak",
+        "text": "Emanete sahip çıkma hangi değere örnektir?",
+        "options": [
+          "İsraf",
+          "Haset",
+          "Güvenilirlik",
+          "Kibir"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Ahlak",
+        "text": "Bir hatadan pişman olup Allah'tan bağışlanma dilemek nedir?",
+        "options": [
+          "Gıybet",
+          "İsraf",
+          "Tövbe",
+          "Riya"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Ahlak",
+        "text": "Nimetleri gereksiz tüketmek nedir?",
+        "options": [
+          "İhlas",
+          "İsraf",
+          "Sabır",
+          "Şükür"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Ahlak",
+        "text": "Bir işi Allah rızası için yapma hangi kavramdır?",
+        "options": [
+          "Haset",
+          "Kibir",
+          "Riya",
+          "İhlas"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Ahlak",
+        "text": "Başkasının arkasından hoşlanmayacağı şeyi söylemek nedir?",
+        "options": [
+          "Dua",
+          "Şükür",
+          "Tevazu",
+          "Gıybet"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Ahlak",
+        "text": "Zorluk karşısında direnç ve metanet göstermek nedir?",
+        "options": [
+          "Haset",
+          "İsraf",
+          "Sabır",
+          "Riya"
+        ],
+        "answer": 2,
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-9-18",
+    "grade": 9,
+    "subject": "Türk Dili ve Edebiyatı",
+    "title": "9. Sınıf Türk Dili ve Edebiyatı – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "Şiir",
+        "text": "Şiirde dizelerin oluşturduğu bölüme ne denir?",
+        "options": [
+          "Olay",
+          "Bent",
+          "Roman",
+          "Sahne"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Şiir",
+        "text": "Dize sonlarındaki ses benzerliği nedir?",
+        "options": [
+          "İmge",
+          "Kafiye",
+          "Öykü",
+          "Tema"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Şiir",
+        "text": "Aynı görev ve anlamdaki eklerin dize sonunda tekrarına ne denir?",
+        "options": [
+          "Ölçü",
+          "Başlık",
+          "Nazım",
+          "Redif"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Şiir",
+        "text": "Şiirin temel duygu veya düşüncesi nedir?",
+        "options": [
+          "Tema",
+          "Dize",
+          "Anlatıcı",
+          "Kafiye"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Söz sanatları",
+        "text": "“Güneş gülümsedi.” hangi sanat vardır?",
+        "options": [
+          "Kişileştirme",
+          "Tezat",
+          "İntak",
+          "Benzetme"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Söz sanatları",
+        "text": "“Deniz gibi mavi gözleri vardı.” hangi sanat vardır?",
+        "options": [
+          "Tezat",
+          "Abartma",
+          "Benzetme",
+          "İntak"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Söz sanatları",
+        "text": "“Dünyalar kadar işim var.” hangi sanat vardır?",
+        "options": [
+          "İntak",
+          "Benzetme",
+          "Tezat",
+          "Abartma"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Hikâye",
+        "text": "Olayların yaşandığı çevre hangi unsurdur?",
+        "options": [
+          "Üslup",
+          "Anlatıcı",
+          "Mekân",
+          "Tema"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Hikâye",
+        "text": "Olayın gerçekleştiği dönem hangi unsurdur?",
+        "options": [
+          "Mekân",
+          "Çatışma",
+          "Zaman",
+          "Kişi"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Hikâye",
+        "text": "Olayı yaşayan kişinin kendi ağzından anlatım hangi kişidir?",
+        "options": [
+          "Üçüncü kişi",
+          "Belirsiz kişi",
+          "İkinci kişi",
+          "Birinci kişi"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Hikâye",
+        "text": "Kişilerin karşı karşıya geldiği anlaşmazlık nedir?",
+        "options": [
+          "Çatışma",
+          "Redif",
+          "Ölçü",
+          "Kafiye"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Hikâye",
+        "text": "Olayların sıralanışına ne denir?",
+        "options": [
+          "Ses düzeni",
+          "Olay örgüsü",
+          "Nazım birimi",
+          "Tema"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Anlatım",
+        "text": "Olayları hareket içinde aktaran anlatım biçimi nedir?",
+        "options": [
+          "Öyküleme",
+          "Tanımlama",
+          "Tartışma",
+          "Betimleme"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Anlatım",
+        "text": "Bir görünüşü ayrıntılarıyla tasvir etmek nedir?",
+        "options": [
+          "Betimleme",
+          "Kanıtlama",
+          "Tartışma",
+          "Öyküleme"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Anlatım",
+        "text": "Bilgi vermeyi amaçlayan anlatım biçimi hangisidir?",
+        "options": [
+          "Diyalog",
+          "Açıklama",
+          "Öyküleme",
+          "Betimleme"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Yazım",
+        "text": "Hangisi doğru yazılmıştır?",
+        "options": [
+          "Hiç bir",
+          "Bir çok",
+          "Birçok",
+          "Herşey"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Yazım",
+        "text": "Hangisi doğru yazılmıştır?",
+        "options": [
+          "Herşey",
+          "Hiçbir",
+          "Hiç bir",
+          "Birşey"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Noktalama",
+        "text": "Doğrudan aktarılan sözler hangi işaretle gösterilebilir?",
+        "options": [
+          "Noktalı virgül",
+          "Kısa çizgi",
+          "Tırnak",
+          "Kesme"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Metin",
+        "text": "Öğretici metinde temel amaç nedir?",
+        "options": [
+          "Kafiye kurmak",
+          "Bilgi vermek",
+          "Olayları gizlemek",
+          "Kurgu üretmek"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Metin",
+        "text": "Bir metnin temel iletisini belirlemek için neye bakılır?",
+        "options": [
+          "Metnin bütününe",
+          "Sayfa numarasına",
+          "Yalnız ilk kelimeye",
+          "Yazı tipine"
+        ],
+        "answer": 0,
+        "image": ""
+      }
+    ]
+  },
+  {
+    "id": "prep-2026-9-19",
+    "grade": 9,
+    "subject": "İngilizce",
+    "title": "9. Sınıf İngilizce – 1. Dönem 2. Yazılı Hazırlık",
+    "count": 20,
+    "questions": [
+      {
+        "topic": "Daily routines",
+        "text": "She ___ to school every day.",
+        "options": [
+          "go",
+          "goes",
+          "going",
+          "gone"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Daily routines",
+        "text": "They ___ breakfast at seven.",
+        "options": [
+          "had been",
+          "having",
+          "have",
+          "has"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Daily routines",
+        "text": "He ___ like coffee.",
+        "options": [
+          "don't",
+          "doesn't",
+          "isn't",
+          "aren't"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Daily routines",
+        "text": "___ you play basketball?",
+        "options": [
+          "Do",
+          "Does",
+          "Has",
+          "Is"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Daily routines",
+        "text": "How often do you exercise? — ___ a week.",
+        "options": [
+          "Twice",
+          "Yesterday",
+          "Tomorrow",
+          "At home"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Daily routines",
+        "text": "My brother usually ___ his homework after school.",
+        "options": [
+          "done",
+          "does",
+          "doing",
+          "do"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Daily routines",
+        "text": "Which word expresses frequency?",
+        "options": [
+          "Chair",
+          "Always",
+          "Blue",
+          "Kitchen"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "People",
+        "text": "A person who never tells lies is ___.",
+        "options": [
+          "honest",
+          "angry",
+          "tall",
+          "lazy"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "People",
+        "text": "A person who likes helping others is ___.",
+        "options": [
+          "careless",
+          "rude",
+          "helpful",
+          "selfish"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "People",
+        "text": "My sister has ___ hair.",
+        "options": [
+          "quickly",
+          "curly",
+          "kindly",
+          "usually"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "People",
+        "text": "Which question asks about appearance?",
+        "options": [
+          "How old is her dog?",
+          "What does she look like?",
+          "Where does she live?",
+          "What time is it?"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Places",
+        "text": "There ___ a library near my school.",
+        "options": [
+          "am",
+          "is",
+          "be",
+          "are"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Places",
+        "text": "There ___ two parks in the town.",
+        "options": [
+          "are",
+          "be",
+          "am",
+          "is"
+        ],
+        "answer": 0,
+        "image": ""
+      },
+      {
+        "topic": "Places",
+        "text": "The bank is next ___ the post office.",
+        "options": [
+          "at",
+          "for",
+          "on",
+          "to"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Places",
+        "text": "You can borrow books from a ___.",
+        "options": [
+          "hospital",
+          "bakery",
+          "library",
+          "station"
+        ],
+        "answer": 2,
+        "image": ""
+      },
+      {
+        "topic": "Places",
+        "text": "Go straight and turn ___.",
+        "options": [
+          "yesterday",
+          "left",
+          "friendly",
+          "often"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Preferences",
+        "text": "I enjoy ___ books.",
+        "options": [
+          "to reads",
+          "read",
+          "reads",
+          "reading"
+        ],
+        "answer": 3,
+        "image": ""
+      },
+      {
+        "topic": "Preferences",
+        "text": "Would you like ___ tea?",
+        "options": [
+          "anyone",
+          "some",
+          "many",
+          "few"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Abilities",
+        "text": "A bird can ___.",
+        "options": [
+          "drives",
+          "fly",
+          "swam",
+          "reading"
+        ],
+        "answer": 1,
+        "image": ""
+      },
+      {
+        "topic": "Abilities",
+        "text": "Can you speak English? — Yes, I ___.",
+        "options": [
+          "am",
+          "do",
+          "can",
+          "have"
+        ],
+        "answer": 2,
+        "image": ""
+      }
+    ]
+  }
+]
